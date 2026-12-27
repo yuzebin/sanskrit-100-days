@@ -40,6 +40,8 @@ AI 在这里干三件事：把散落经验压成课纲、把工具串成流水�
 
 ## 每日固定动作（10 分钟版，主线）
 
+**线上互动跟练**：[https://yuzebin.github.io/sanskrit-100-days/](https://yuzebin.github.io/sanskrit-100-days/)（含[百日总览](https://yuzebin.github.io/sanskrit-100-days/overview.html)、四段计时器、盲读遮罩与 `day-NNN.md` 导出，进度存本机浏览器 `localStorage`）。
+
 背 2 min · 词 3 min · 一步 4 min · 一行 1 min —— 一天只练一个动作。逐日表见 **`十分钟日课.md`**。
 
 原 63 分钟全套保留在 `课程-逐日.md`，作周末加练，不影响打卡。
@@ -83,6 +85,11 @@ AI 在这里干三件事：把散落经验压成课纲、把工具串成流水�
 - `梵语百日课纲.md` — 课纲：六条铁律、十个十日块、材料工具、避坑
 - `模板/day-模板.md` — 每日记录模板
 - `day-001.md` — 第一天（已生成，待填）
+- `材料/核心偈颂库.md` — 100 天涉及的全部 29 首《薄伽梵歌》核心偈颂（IAST + 天城体 + 逐词切分 + 节奏提示）
+- `材料/字母与发音速查.md` — 天城体 48 字母体系、辅助符号与高频连写速查
+- `材料/五格与连声速查.md` — a 结尾五格视觉卡、阴性/中性、动词三根、Day 71–80 连声规则、四类复合词与六栏表范例
+- `docs/` — 零构建互动跟练网页（GitHub Pages 根：`index.html`、`overview.html`、`iast.js`、`data.js`、`app.js`、`overview.js`、`style.css`）
+- `scripts/` — `corpus-data.mjs`（语料真源）、`build-web-data.mjs`（生成 `docs/data.js` 与 `材料/核心偈颂库.md`）、`verify-site.mjs`（全量校验脚本）
 
 ## 工具
 

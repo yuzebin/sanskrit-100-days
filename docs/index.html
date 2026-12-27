@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>梵语百日 · 今日跟练</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark" id="dayMark">001</div>
+      <div>
+        <h1>
+          <span id="dayTitle">DAY 001</span>
+          <span class="badge-review hidden" id="reviewBadge">⟲ 回翻</span>
+          <span class="badge-check hidden" id="checkpointBadge">验收</span>
+        </h1>
+        <p class="brand-meta" id="dayMeta">—</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <button class="btn sm" id="prevDay" type="button" title="前一天">‹</button>
+      <select class="day-select" id="daySelect" aria-label="切换日期"></select>
+      <button class="btn sm" id="nextDay" type="button" title="后一天">›</button>
+      <a class="btn" href="overview.html">百日总览</a>
+      <button class="btn primary" id="openRefBtn" type="button">速查参考</button>
+    </div>
+  </header>
+
+  <main class="layout">
+    <aside class="rail panel">
+      <h2>今日四段 · 10 分钟</h2>
+      <ol id="stepNav"></ol>
+      <div class="rail-bar"><i id="dayBar" style="width:0%"></i></div>
+      <p class="rail-count">
+        <span id="dayCount">0 / 4</span>
+        <span id="globalCount">累计 0 / 100</span>
+      </p>
+      <div class="rail-keys">
+        <div><span class="kbd">Space</span>开始 / 暂停</div>
+        <div><span class="kbd">Enter</span>完成并下一步</div>
+        <div><span class="kbd">←</span><span class="kbd">→</span>切换步骤</div>
+        <div><span class="kbd">Esc</span>收起速查</div>
+      </div>
+    </aside>
+
+    <section class="stage panel">
+      <div class="stage-top">
+        <span class="pill s-0" id="stepPill">背 · 2 分钟</span>
+        <span class="muted" id="stepHint"></span>
+      </div>
+
+      <div class="timer-row">
+        <div class="timer idle" id="timerDisplay">02:00</div>
+        <div class="timer-controls">
+          <button class="btn primary big" id="btnTimer" type="button">开始</button>
+          <button class="btn big" id="btnDone" type="button">完成 → 下一步</button>
+          <button class="btn ghost sm" id="btnResetTimer" type="button">重置</button>
+        </div>
+      </div>
+
+      <div id="stepContent"></div>
+    </section>
+  </main>
+
+  <div class="backdrop" id="drawerBackdrop"></div>
+  <aside class="drawer" id="refDrawer" aria-label="速查参考" aria-hidden="true">
+    <div class="drawer-head">
+      <h2>速查参考</h2>
+      <button class="btn sm" id="closeRefBtn" type="button">关闭</button>
+    </div>
+    <nav class="drawer-tabs" id="drawerTabs">
+      <button class="btn sm active" data-tab="alphabet" type="button">字母表</button>
+      <button class="btn sm" data-tab="grammar" type="button">五格与连声</button>
+      <button class="btn sm" data-tab="verses" type="button">偈颂库</button>
+      <button class="btn sm" data-tab="sixcol" type="button">六栏表模板</button>
+    </nav>
+    <div class="drawer-body" id="drawerBody"></div>
+  </aside>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="iast.js"></script>
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>

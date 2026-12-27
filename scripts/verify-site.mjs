@@ -1,0 +1,166 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import { fileURLToPath } from 'node:url';
+import { createRequire } from 'node:module';
+import { execFileSync } from 'node:child_process';
+
+const require = createRequire(import.meta.url);
+const __dirname = path.dirname(fileURLToPath(import.meta.url));
+const ROOT = path.resolve(__dirname, '..');
+
+const iastMod = require('../docs/iast.js');
+const data = require('../docs/data.js');
+
+const { iastToDevanagari, hasResidualLatin } = iastMod;
+
+function testIast() {
+  const g1 = iastToDevanagari('dharmakṣetre kurukṣetre samavetā yuyutsavaḥ | māmakāḥ pāṇḍavāś caiva kim akurvata sañjaya ||');
+  assert.equal(hasResidualLatin(g1), false, `Gita 1.1 residual Latin: ${g1}`);
+  for (const tok of ['धर्मक्षेत्रे', 'कुरुक्षेत्रे', 'पाण्डवाश्', 'सञ्जय', '।', '॥']) {
+    assert.ok(g1.includes(tok), `Gita 1.1 missing ${tok} in ${g1}`);
+  }
+
+  const g247 = iastToDevanagari("karmaṇy evādhikāras te mā phaleṣu kadācana | mā karmaphalahetur bhūr mā te saṅgo 'stv akarmaṇi ||");
+  assert.equal(hasResidualLatin(g247), false, `Gita 2.47 residual Latin: ${g247}`);
+  for (const tok of ['कर्मण्य्', 'एवाधिकारस्', 'फलेषु', 'सङ्गोऽस्त्व्', 'अकर्मणि', '।', '॥']) {
+    assert.ok(g247.includes(tok), `Gita 2.47 missing ${tok} in ${g247}`);
+  }
+
+  // Test combining diacritics normalization and anusvara variant
+  assert.equal(iastToDevanagari('ṛ\u0304'), 'ॠ');
+  assert.equal(iastToDevanagari('ṁ'), 'ं');
+
+  // Test all 48+ letters, marks, conjuncts, and core words
+  const tokens = [
+    'a', 'ā', 'i', 'ī', 'u', 'ū', 'ṛ', 'ṝ', 'ḷ', 'ḹ', 'e', 'ai', 'o', 'au',
+    'ka', 'kha', 'ga', 'gha', 'ṅa',
+    'ca', 'cha', 'ja', 'jha', 'ña',
+    'ṭa', 'ṭha', 'ḍa', 'ḍha', 'ṇa',
+    'ta', 'tha', 'da', 'dha', 'na',
+    'pa', 'pha', 'ba', 'bha', 'ma',
+    'ya', 'ra', 'la', 'va', 'śa', 'ṣa', 'sa', 'ha',
+    'aṃ', 'aḥ', 'kṣa', 'jña', 'śra', 'tra', 'pra', 'dra',
+    'dharma', 'kṣetra', 'arjuna', 'kṛṣṇa', 'karma', 'guru', 'jñāna',
+    'devaḥ', 'kurukṣetre', 'pāṇḍavāś', 'caiva', 'yuyutsavaḥ', 'bhūr', "saṅgo 'stv"
+  ];
+  for (const t of tokens) {
+    const dev = iastToDevanagari(t);
+    assert.ok(dev.length > 0, `Empty output for ${t}`);
+    assert.equal(hasResidualLatin(dev), false, `Residual Latin for ${t} -> ${dev}`);
+  }
+  assert.equal(iastToDevanagari('kṣa'), 'क्ष');
+  assert.equal(iastToDevanagari('jña'), 'ज्ञ');
+  assert.equal(iastToDevanagari('śrī'), 'श्री');
+  assert.equal(iastToDevanagari('tra'), 'त्र');
+  assert.equal(iastToDevanagari('pra'), 'प्र');
+  assert.equal(iastToDevanagari('dra'), 'द्र');
+  console.log(`[PASS] docs/iast.js (${tokens.length} tokens + Gita 1.1 & 2.47)`);
+}
+
+const REQUIRED_VERSES = [
+  '1.1', '1.2', '1.3', '1.4', '1.5',
+  '2.1', '2.2', '2.3', '2.4', '2.5',
+  '2.11', '2.12', '2.13', '2.14', '2.15', '2.16', '2.17', '2.18', '2.19', '2.20', '2.21', '2.22', '2.23', '2.24', '2.25', '2.26', '2.27',
+  '2.47', '2.48'
+];
+
+function testData() {
+  assert.equal(data.blocks.length, 10, `Expected 10 blocks, got ${data.blocks.length}`);
+  assert.equal(data.days.length, 100, `Expected 100 days, got ${data.days.length}`);
+
+  const serialized = JSON.stringify(data);
+  assert.equal(/\bundefined\b/.test(serialized), false, 'Found literal "undefined" in data.js');
+
+  const verseIds = new Set(data.verses.map((v) => v.id));
+  for (const id of REQUIRED_VERSES) {
+    assert.ok(verseIds.has(id), `Missing required verse ${id}`);
+  }
+  for (const v of data.verses) {
+    assert.ok(v.lines.length === 2, `Verse ${v.id} must have 2 lines`);
+    assert.ok(v.devanagariLines.length === 2, `Verse ${v.id} must have 2 Devanagari lines`);
+    assert.ok(v.padaccheda.length >= 4, `Verse ${v.id} padaccheda too short`);
+    assert.ok(v.rhythm && v.summaryZh, `Verse ${v.id} missing rhythm/summaryZh`);
+    v.lines.forEach((ln, idx) => {
+      const recomputed = iastToDevanagari(ln);
+      assert.equal(v.devanagariLines[idx], recomputed, `Mismatch Devanagari for ${v.id} line ${idx + 1}`);
+      assert.equal(hasResidualLatin(recomputed), false, `Residual Latin in ${v.id} line ${idx + 1}: ${recomputed}`);
+    });
+  }
+
+  for (let i = 0; i < 100; i++) {
+    const d = data.days[i];
+    const expectedDay = i + 1;
+    assert.equal(d.day, expectedDay, `Day sequence broken at index ${i}`);
+    assert.ok(d.block >= 1 && d.block <= 10, `Invalid block for day ${expectedDay}`);
+    assert.ok(d.title && d.title.trim().length > 0, `Empty title for day ${expectedDay}`);
+    assert.equal(d.isReview, expectedDay % 7 === 0, `Wrong isReview flag on day ${expectedDay}`);
+    assert.ok(verseIds.has(d.recite.verseId), `Missing recite verse ${d.recite.verseId} on day ${expectedDay}`);
+    assert.ok(Array.isArray(d.words) && d.words.length > 0, `Empty words on day ${expectedDay}`);
+    for (const w of d.words) {
+      assert.ok(w.iast && w.devanagari && w.gloss, `Incomplete word card on day ${expectedDay}`);
+      assert.equal(hasResidualLatin(w.devanagari), false, `Residual Latin in word ${w.iast} on day ${expectedDay}: ${w.devanagari}`);
+    }
+    assert.ok(d.step && d.step.task && d.step.task.trim().length > 0, `Empty step.task on day ${expectedDay}`);
+    assert.ok(d.anchor && d.anchor.trim().length > 0, `Empty anchor on day ${expectedDay}`);
+  }
+  console.log(`[PASS] docs/data.js (10 blocks, 100 days, ${data.verses.length} verses)`);
+}
+
+function testMaterials() {
+  const files = ['核心偈颂库.md', '字母与发音速查.md', '五格与连声速查.md'];
+  for (const name of files) {
+    const full = path.join(ROOT, '材料', name);
+    assert.ok(fs.existsSync(full), `Missing 材料/${name}`);
+    const content = fs.readFileSync(full, 'utf8');
+    assert.ok(content.length > 500, `材料/${name} looks unexpectedly short`);
+  }
+  const lib = fs.readFileSync(path.join(ROOT, '材料', '核心偈颂库.md'), 'utf8');
+  for (const v of data.verses) {
+    assert.ok(lib.includes(`## ${v.id}`), `核心偈颂库.md missing heading for ${v.id}`);
+    for (const ln of v.lines) {
+      assert.ok(lib.includes(ln), `核心偈颂库.md missing IAST line for ${v.id}: ${ln}`);
+    }
+  }
+  console.log('[PASS] 材料/ markdown files & 29-verse sync');
+}
+
+function testHtmlAndSyntax() {
+  const htmlFiles = ['index.html', 'overview.html'];
+  for (const hf of htmlFiles) {
+    const full = path.join(ROOT, 'docs', hf);
+    const html = fs.readFileSync(full, 'utf8');
+    const refs = [...html.matchAll(/(?:src|href)=["']([^"']+)["']/g)].map((m) => m[1]);
+    for (const r of refs) {
+      if (r.startsWith('#') || r.startsWith('mailto:')) continue;
+      assert.equal(/^https?:\/\//i.test(r), false, `External CDN reference found in ${hf}: ${r}`);
+      const target = r.split('?')[0];
+      assert.ok(fs.existsSync(path.join(ROOT, 'docs', target)), `Missing asset ${target} referenced by ${hf}`);
+    }
+  }
+
+  const appJs = fs.readFileSync(path.join(ROOT, 'docs', 'app.js'), 'utf8');
+  const overviewJs = fs.readFileSync(path.join(ROOT, 'docs', 'overview.js'), 'utf8');
+  assert.ok(appJs.includes("'sanskrit_100days_v1'"), 'app.js missing storage key sanskrit_100days_v1');
+  assert.ok(overviewJs.includes("'sanskrit_100days_v1'"), 'overview.js missing storage key sanskrit_100days_v1');
+
+  const jsFiles = [
+    'docs/iast.js',
+    'docs/data.js',
+    'docs/app.js',
+    'docs/overview.js',
+    'scripts/corpus-data.mjs',
+    'scripts/build-web-data.mjs',
+    'scripts/verify-site.mjs'
+  ];
+  for (const jf of jsFiles) {
+    execFileSync(process.execPath, ['--check', path.join(ROOT, jf)], { stdio: 'inherit' });
+  }
+  console.log(`[PASS] HTML local assets & node --check (${jsFiles.length} JS files)`);
+}
+
+testIast();
+testData();
+testMaterials();
+testHtmlAndSyntax();
+console.log('ALL CHECKS PASSED.');

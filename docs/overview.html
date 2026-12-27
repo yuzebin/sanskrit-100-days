@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>梵语百日 · 总览</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <div class="brand">
+      <div class="mark">百日</div>
+      <div>
+        <h1>梵语百日 · 总览</h1>
+        <p class="brand-meta">先背后懂 · 10 块 100 天</p>
+      </div>
+    </div>
+    <div class="top-actions">
+      <a class="btn primary" id="continueBtn" href="index.html">继续跟练</a>
+      <button class="btn" id="exportJsonBtn" type="button">导出 JSON</button>
+      <button class="btn" id="importJsonBtn" type="button">导入 JSON</button>
+      <input type="file" id="importFile" accept="application/json,.json" class="hidden">
+    </div>
+  </header>
+
+  <main class="overview-wrap">
+    <section class="stats-row">
+      <div class="stat-card panel">
+        <div class="stat-label">已完成天数</div>
+        <div class="stat-value" id="statDoneDays">0 / 100</div>
+        <div class="stat-bar"><i id="statBar" style="width:0%"></i></div>
+      </div>
+      <div class="stat-card panel">
+        <div class="stat-label">完成进度</div>
+        <div class="stat-value" id="statPct">0%</div>
+      </div>
+      <div class="stat-card panel">
+        <div class="stat-label">累计步骤</div>
+        <div class="stat-value" id="statSteps">0 / 400</div>
+      </div>
+    </section>
+
+    <div id="blocksContainer"></div>
+  </main>
+
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+  <script src="iast.js"></script>
+  <script src="data.js"></script>
+  <script src="overview.js"></script>
+</body>
+</html>
