@@ -1,5 +1,5 @@
 #!/usr/bin/env bash
-# 一键打卡：勾选 + 重算进度 + 连同当天日课一起 commit & push
+# 一键打卡：勾选并写入打卡日期 + 重算进度 + 连同当天日课一起 commit & push
 set -euo pipefail
 
 MODE="check"
@@ -35,7 +35,7 @@ while [ $# -gt 0 ]; do
 done
 
 RESULT="$(python3 - "$MODE" ${DAYS[@]+"${DAYS[@]}"} <<'PY'
-import sys, re, pathlib
+import sys, re, pathlib, datetime
 
 mode = sys.argv[1]
 args = [int(x) for x in sys.argv[2:]]
@@ -56,6 +56,21 @@ if mode == "check" and not args:
     else:
         mode = "status"
 
+def practice_date(day):
+    """实际打卡日期：先取 day-NNN.md 表头（Day NNN｜YYYY-MM-DD），取不到再用当天。"""
+    f = pathlib.Path(f"day-{day}.md")
+    if f.exists():
+        head = f.read_text(encoding="utf-8").split("\n", 1)[0].strip()
+        m = re.fullmatch(rf"Day {day}｜(\d{{4}}-\d{{2}}-\d{{2}})", head)
+        if m:
+            try:
+                datetime.date.fromisoformat(m.group(1))
+            except ValueError:
+                pass
+            else:
+                return m.group(1)
+    return datetime.date.today().isoformat()
+
 for n in args:
     if not 1 <= n <= 100:
         print(f"ERR:Day {n} 超出 1-100"); sys.exit(1)
@@ -72,6 +87,10 @@ for n in args:
         if m.group(2) == target:
             notes.append(f"Day {day} 已是目标状态，未改动"); continue
         s = pat.sub(lambda mm: mm.group(1) + target + mm.group(3), s, count=1)
+        if mode == "check":
+            # 行日期写成实际打卡日期，不再沿用 new-day.sh 的登记日期；日期位格式不对就不动
+            s = re.sub(rf"^(- \[x\] \*\*Day {day}\*\* · )(?:____-__-__|\d{{4}}-\d{{2}}-\d{{2}})(?= · |$)",
+                       lambda mm: mm.group(1) + practice_date(day), s, count=1, flags=re.M)
         changed = True
         notes.append(f"{'已勾' if mode == 'check' else '已撤销'} Day {day}")
 

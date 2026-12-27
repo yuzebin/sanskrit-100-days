@@ -125,6 +125,41 @@ function testMaterials() {
   console.log('[PASS] 材料/ markdown files & 29-verse sync');
 }
 
+// 打卡表的行日期是打卡脚本的派生数据：已勾的 Day 行日期必须等于 day-NNN.md 表头日期。
+// 每晚 21:00 的督促靠行日期判断「今天是否已打卡」，这里错了它就会读错。
+function isIsoDate(s) {
+  const m = /^(\d{4})-(\d{2})-(\d{2})$/.exec(s);
+  if (!m) return false;
+  const d = new Date(Date.UTC(Number(m[1]), Number(m[2]) - 1, Number(m[3])));
+  return d.getUTCFullYear() === Number(m[1]) && d.getUTCMonth() === Number(m[2]) - 1 && d.getUTCDate() === Number(m[3]);
+}
+
+function testCheckinTable() {
+  const table = fs.readFileSync(path.join(ROOT, '打卡表.md'), 'utf8');
+  const rows = [...table.matchAll(/^- \[([ x])\] \*\*Day (\d{3})\*\*(.*)$/gm)];
+  assert.equal(rows.length, 100, `Expected 100 Day rows in 打卡表.md, got ${rows.length}`);
+
+  let checked = 0;
+  for (const [, mark, num, rest] of rows) {
+    if (mark !== 'x') continue;
+    checked++;
+    const dayFile = `day-${num}.md`;
+    const dayPath = path.join(ROOT, dayFile);
+    assert.ok(fs.existsSync(dayPath), `Day ${num} 已打卡，但 ${dayFile} 不存在`);
+
+    const head = fs.readFileSync(dayPath, 'utf8').split('\n')[0].trim();
+    const header = /^Day (\d{3})｜(\d{4}-\d{2}-\d{2})$/.exec(head);
+    assert.ok(
+      header && header[1] === num && isIsoDate(header[2]),
+      `Day ${num} 已打卡，但 ${dayFile} 表头不是「Day ${num}｜YYYY-MM-DD」：${head}`
+    );
+
+    const rowDate = rest.split(' · ').map((f) => f.trim()).find(Boolean) || '';
+    assert.equal(rowDate, header[2], `Day ${num} 打卡日期不符：打卡表「${rowDate}」≠ ${dayFile} 表头「${header[2]}」`);
+  }
+  console.log(`[PASS] 打卡表.md (${checked} 天已打卡，行日期 = day-NNN.md 表头日期)`);
+}
+
 function testHtmlAndSyntax() {
   const htmlFiles = ['index.html', 'overview.html'];
   for (const hf of htmlFiles) {
@@ -239,5 +274,6 @@ testIast();
 testData();
 testAudioAssets();
 testMaterials();
+testCheckinTable();
 testHtmlAndSyntax();
 console.log('ALL CHECKS PASSED.');
