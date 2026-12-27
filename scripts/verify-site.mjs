@@ -159,8 +159,85 @@ function testHtmlAndSyntax() {
   console.log(`[PASS] HTML local assets & node --check (${jsFiles.length} JS files)`);
 }
 
+function isValidMp3Header(buf) {
+  if (buf.length < 500) return false;
+  if (buf[0] === 0x49 && buf[1] === 0x44 && buf[2] === 0x33) return true; // ID3
+  return buf[0] === 0xff && (buf[1] & 0xe0) === 0xe0; // MPEG frame sync
+}
+
+function probeDuration(filePath) {
+  const out = execFileSync(
+    'ffprobe',
+    ['-v', 'error', '-show_entries', 'format=duration', '-of', 'default=noprint_wrappers=1:nokey=1', filePath],
+    { encoding: 'utf8' }
+  ).trim();
+  const dur = Number(out);
+  assert.ok(Number.isFinite(dur) && dur > 0.05, `Invalid duration (${out}) for ${filePath}`);
+  return dur;
+}
+
+function testAudioAssets() {
+  const manifestPath = path.join(ROOT, 'docs', 'audio', 'manifest.json');
+  assert.ok(fs.existsSync(manifestPath), 'Missing docs/audio/manifest.json');
+  const manifest = JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  assert.ok(data.audio, 'docs/data.js missing top-level audio mapping');
+
+  const refs = new Set();
+
+  for (const v of data.verses) {
+    assert.ok(v.audio, `Verse ${v.id} missing audio path`);
+    assert.equal(v.audio, manifest.verses[v.id], `Verse ${v.id} audio mismatch with manifest`);
+    assert.equal(v.audio, data.audio.verses[v.id], `Verse ${v.id} audio mismatch with data.audio`);
+    refs.add(v.audio);
+  }
+
+  for (const day of data.days) {
+    for (const w of day.words) {
+      assert.ok(w.audio, `Word ${w.iast} on day ${day.day} missing audio path`);
+      assert.equal(w.audio, manifest.words[w.iast], `Word ${w.iast} audio mismatch with manifest`);
+      refs.add(w.audio);
+    }
+  }
+
+  const ref = data.reference;
+  const letterItems = [
+    ...ref.vowels,
+    ...ref.stopGroups.flatMap((g) => g.items),
+    ...ref.semivowels,
+    ...ref.sibilants,
+    ...ref.marks,
+    ...ref.conjuncts
+  ];
+  for (const it of letterItems) {
+    assert.ok(it.audio, `Letter ${it.iast} missing audio path`);
+    assert.equal(it.audio, manifest.letters[it.iast], `Letter ${it.iast} audio mismatch with manifest`);
+    refs.add(it.audio);
+  }
+
+  let totalBytes = 0;
+  let minDur = Infinity;
+  let maxDur = 0;
+  for (const rel of refs) {
+    const full = path.join(ROOT, 'docs', rel);
+    assert.ok(fs.existsSync(full), `Missing audio file: docs/${rel}`);
+    const buf = fs.readFileSync(full);
+    assert.ok(isValidMp3Header(buf), `Invalid MP3 header or size (<500B): docs/${rel} (${buf.length}B)`);
+    totalBytes += buf.length;
+    const dur = probeDuration(full);
+    if (dur < minDur) minDur = dur;
+    if (dur > maxDur) maxDur = dur;
+  }
+
+  const maxBudgetBytes = 10 * 1024 * 1024;
+  assert.ok(totalBytes <= maxBudgetBytes, `docs/audio exceeds 10 MB budget: ${totalBytes} bytes`);
+  console.log(
+    `[PASS] docs/audio (${refs.size} MP3 files, ${(totalBytes / (1024 * 1024)).toFixed(2)} MB, dur ${minDur.toFixed(2)}s–${maxDur.toFixed(2)}s)`
+  );
+}
+
 testIast();
 testData();
+testAudioAssets();
 testMaterials();
 testHtmlAndSyntax();
 console.log('ALL CHECKS PASSED.');

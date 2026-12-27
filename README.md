@@ -88,8 +88,8 @@ AI 在这里干三件事：把散落经验压成课纲、把工具串成流水�
 - `材料/核心偈颂库.md` — 100 天涉及的全部 29 首《薄伽梵歌》核心偈颂（IAST + 天城体 + 逐词切分 + 节奏提示）
 - `材料/字母与发音速查.md` — 天城体 48 字母体系、辅助符号与高频连写速查
 - `材料/五格与连声速查.md` — a 结尾五格视觉卡、阴性/中性、动词三根、Day 71–80 连声规则、四类复合词与六栏表范例
-- `docs/` — 零构建互动跟练网页（GitHub Pages 根：`index.html`、`overview.html`、`iast.js`、`data.js`、`app.js`、`overview.js`、`style.css`）
-- `scripts/` — `corpus-data.mjs`（语料真源）、`build-web-data.mjs`（生成 `docs/data.js` 与 `材料/核心偈颂库.md`）、`verify-site.mjs`（全量校验脚本）
+- `docs/` — 零构建互动跟练网页（GitHub Pages 根：`index.html`、`overview.html`、`iast.js`、`data.js`、`app.js`、`overview.js`、`style.css` 及内置 `audio/` 梵语人声 MP3）
+- `scripts/` — `corpus-data.mjs`（语料真源）、`build-web-data.mjs`（生成 `docs/data.js` 与 `材料/核心偈颂库.md`）、`generate-audio.py`（批量合成 `docs/audio/` MP3 与清单）、`verify-site.mjs`（全量校验脚本）
 
 ## 工具
 

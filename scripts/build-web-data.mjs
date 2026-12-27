@@ -360,7 +360,22 @@ function defaultAnchor(d, raw) {
   return fallbackMap[d] || '今天这一步里，最确定与最不确定的一处各是什么？';
 }
 
+function loadAudioManifest() {
+  const manifestPath = path.join(ROOT, 'docs', 'audio', 'manifest.json');
+  if (!fs.existsSync(manifestPath)) return null;
+  try {
+    return JSON.parse(fs.readFileSync(manifestPath, 'utf8'));
+  } catch (err) {
+    throw new Error(`Failed to parse ${manifestPath}: ${err.message}`);
+  }
+}
+
 function buildData() {
+  const audioManifest = loadAudioManifest();
+  const verseAudio = audioManifest?.verses || {};
+  const wordAudio = audioManifest?.words || {};
+  const letterAudio = audioManifest?.letters || {};
+
   const verses = VERSES_RAW.map((v) => {
     const devanagariLines = v.lines.map((ln) => mustDevanagari(ln, `verse ${v.id}`));
     const padaccheda = v.padaccheda.map((p) => ({
@@ -378,7 +393,8 @@ function buildData() {
       devanagariLines,
       padaccheda,
       rhythm: v.rhythm,
-      summaryZh: v.summaryZh
+      summaryZh: v.summaryZh,
+      audio: verseAudio[v.id] || ''
     };
   });
 
@@ -389,6 +405,10 @@ function buildData() {
     const raw = rawDays.get(d);
     const recite = reciteForDay(d);
     const { source, words } = makeWordList(d, raw.rawWords, raw.block);
+    const wordsWithAudio = words.map((w) => ({
+      ...w,
+      audio: wordAudio[w.iast] || ''
+    }));
     const task = raw.task;
     const isCheckpoint = raw.rawTask.includes('验收') || d === 100;
 
@@ -399,7 +419,7 @@ function buildData() {
       isReview: d % 7 === 0,
       isCheckpoint,
       recite,
-      words,
+      words: wordsWithAudio,
       wordsSource: source,
       step: {
         subject: raw.subject || recite.label,
@@ -410,8 +430,22 @@ function buildData() {
     });
   }
 
+  const withLetterAudio = (arr) => arr.map((item) => ({
+    ...item,
+    audio: letterAudio[item.iast] || ''
+  }));
+
   const reference = {
     ...REFERENCE_RAW,
+    vowels: withLetterAudio(REFERENCE_RAW.vowels),
+    stopGroups: REFERENCE_RAW.stopGroups.map((g) => ({
+      ...g,
+      items: withLetterAudio(g.items)
+    })),
+    semivowels: withLetterAudio(REFERENCE_RAW.semivowels),
+    sibilants: withLetterAudio(REFERENCE_RAW.sibilants),
+    marks: withLetterAudio(REFERENCE_RAW.marks),
+    conjuncts: withLetterAudio(REFERENCE_RAW.conjuncts),
     declensions: REFERENCE_RAW.declensions.map((row) => ({
       ...row,
       nomDev: mustDevanagari(row.nom, `decl ${row.stem} nom`),
@@ -422,7 +456,19 @@ function buildData() {
     }))
   };
 
-  return { blocks, verses, days, reference };
+  const audio = audioManifest
+    ? {
+        voice: audioManifest.voice,
+        fallbackVoice: audioManifest.fallbackVoice || '',
+        format: audioManifest.format || '',
+        counts: audioManifest.counts || {},
+        verses: verseAudio,
+        words: wordAudio,
+        letters: letterAudio
+      }
+    : null;
+
+  return { blocks, verses, days, reference, audio };
 }
 
 function buildVerseLibraryMarkdown(verses, days) {

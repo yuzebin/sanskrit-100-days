@@ -593,10 +593,35 @@ a {
   color: #fcfaf4;
 }
 
-.speech-hint {
+.speech-hint,
+.audio-status {
   font-size: 12px;
   color: var(--muted);
   margin: 8px 0 0;
+  padding: 5px 10px;
+  border-radius: 7px;
+  background: rgba(237, 230, 214, 0.55);
+  border: 1px solid var(--line);
+  display: inline-block;
+  max-width: 100%;
+}
+
+.audio-status.playing {
+  color: var(--c-step);
+  background: var(--c-step-bg);
+  border-color: #c5dac7;
+}
+
+.audio-status.fallback {
+  color: var(--c-line);
+  background: var(--c-line-bg);
+  border-color: #dfd2b6;
+}
+
+.audio-status.warn {
+  color: var(--accent);
+  background: var(--accent-soft);
+  border-color: #dec2b8;
 }
 
 .fold {

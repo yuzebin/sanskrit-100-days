@@ -162,7 +162,8 @@
         }
       ],
       "rhythm": "前句 8+8：dharma-kṣetre / kuru-kṣetre ｜ samavetā / yuyutsavaḥ；后句 8+8：māmakāḥ pāṇḍavāś caiva ｜ kim akurvata sañjaya。「kṣetre」连押，起势庄重。",
-      "summaryZh": "持国王问三阇耶：我军与般度诸子齐集法野俱卢之野，意欲交战，究竟做了何事？"
+      "summaryZh": "持国王问三阇耶：我军与般度诸子齐集法野俱卢之野，意欲交战，究竟做了何事？",
+      "audio": "audio/verses/gita-1-1.mp3"
     },
     {
       "id": "1.2",
@@ -236,7 +237,8 @@
         }
       ],
       "rhythm": "前句落点在 duryodhanas tadā，后句两个长音 ācāryam / rājā 撑起仪仗感，收于 abravīt。",
-      "summaryZh": "三阇耶答：彼时难敌见般度军阵严整，趋近师长德罗纳，出言禀告。"
+      "summaryZh": "三阇耶答：彼时难敌见般度军阵严整，趋近师长德罗纳，出言禀告。",
+      "audio": "audio/verses/gita-1-2.mp3"
     },
     {
       "id": "1.3",
@@ -310,7 +312,8 @@
         }
       ],
       "rhythm": "阴性长音 -īm / -ām 贯穿上句，下句三个具格 -eṇa / -eṇa / -tā 节奏铿锵，点出「您的弟子」。",
-      "summaryZh": "难敌对德罗纳说：师长请看，这支般度大军正是您那位聪慧弟子——木柱王之子——亲手布列的。"
+      "summaryZh": "难敌对德罗纳说：师长请看，这支般度大军正是您那位聪慧弟子——木柱王之子——亲手布列的。",
+      "audio": "audio/verses/gita-1-3.mp3"
     },
     {
       "id": "1.4",
@@ -384,7 +387,8 @@
         }
       ],
       "rhythm": "双 ca 领衔下句排比（virāṭaś ca / drupadaś ca），气口短促有力，适合体会 -aś ca 连声。",
-      "summaryZh": "此间勇士云集，皆为大弓手，战力堪比怖军与阿周那：有萨蒂亚基、毗罗陀王与大车战将木柱王。"
+      "summaryZh": "此间勇士云集，皆为大弓手，战力堪比怖军与阿周那：有萨蒂亚基、毗罗陀王与大车战将木柱王。",
+      "audio": "audio/verses/gita-1-4.mp3"
     },
     {
       "id": "1.5",
@@ -458,7 +462,8 @@
         }
       ],
       "rhythm": "全偈密集出现四次 -ś ca（-uś ce / -aś ca ×3），是练腭化 visarga 极佳的绕口句。",
-      "summaryZh": "还有刚幢、明察者、英武的迦尸王，以及胜众者、贡蒂波阇与人中豪杰希毗王。"
+      "summaryZh": "还有刚幢、明察者、英武的迦尸王，以及胜众者、贡蒂波阇与人中豪杰希毗王。",
+      "audio": "audio/verses/gita-1-5.mp3"
     },
     {
       "id": "2.1",
@@ -527,7 +532,8 @@
         }
       ],
       "rhythm": "上句后半 aśrupūrṇākulekṣaṇam 一口气 8 音节连绵而下，状写泪眼模糊；下句收于 uvāca madhusūdanaḥ。",
-      "summaryZh": "三阇耶说：见他如此为悲悯所侵，泪水盈眶、心神迷茫，黑天向这位消沉者说出了这番话。"
+      "summaryZh": "三阇耶说：见他如此为悲悯所侵，泪水盈眶、心神迷茫，黑天向这位消沉者说出了这番话。",
+      "audio": "audio/verses/gita-2-1.mp3"
     },
     {
       "id": "2.2",
@@ -596,7 +602,8 @@
         }
       ],
       "rhythm": "下句三个否定前缀 a- 排比：anārya- / asvargyam / akīrtikaram，连声如锤，末字呼名 arjuna。",
-      "summaryZh": "世尊说：阿周那啊，危难当头，这般迷惘怯懦从何袭来？此乃非君子所行、有违天道、有损令名之举。"
+      "summaryZh": "世尊说：阿周那啊，危难当头，这般迷惘怯懦从何袭来？此乃非君子所行、有违天道、有损令名之举。",
+      "audio": "audio/verses/gita-2-2.mp3"
     },
     {
       "id": "2.3",
@@ -680,7 +687,8 @@
         }
       ],
       "rhythm": "tyaktvottiṣṭha（tyaktvā + uttiṣṭha，ā+u→o）是全偈转折点，一扬一顿，收尾呼名极具号召力。",
-      "summaryZh": "普莉塔之子，切莫堕入懦弱，这与你不相称！舍弃这卑微的心志软弱，起身而战吧，制敌者！"
+      "summaryZh": "普莉塔之子，切莫堕入懦弱，这与你不相称！舍弃这卑微的心志软弱，起身而战吧，制敌者！",
+      "audio": "audio/verses/gita-2-3.mp3"
     },
     {
       "id": "2.4",
@@ -754,7 +762,8 @@
         }
       ],
       "rhythm": "上下句末分别以 madhusūdana / arisūdana 对押呼应，中段 pratiyotsyāmi 齿音连击显出阿周那的痛切迟疑。",
-      "summaryZh": "阿周那说：灭蜜魔者啊，毗湿摩与德罗纳皆堪受礼敬，我如何在战场上以箭相向？"
+      "summaryZh": "阿周那说：灭蜜魔者啊，毗湿摩与德罗纳皆堪受礼敬，我如何在战场上以箭相向？",
+      "audio": "audio/verses/gita-2-4.mp3"
     },
     {
       "id": "2.5",
@@ -863,7 +872,8 @@
         }
       ],
       "rhythm": "转为 4×11 音节的 Upajāti（优波阇底）格律，节奏更沉郁悠长；末词 rudhirapradigdhān 收束沉痛。",
-      "summaryZh": "不杀这般尊贵的师长，宁可在世乞食维生；若杀贪求利欲的师长，即在此世所享之乐也染满鲜血。"
+      "summaryZh": "不杀这般尊贵的师长，宁可在世乞食维生；若杀贪求利欲的师长，即在此世所享之乐也染满鲜血。",
+      "audio": "audio/verses/gita-2-5.mp3"
     },
     {
       "id": "2.11",
@@ -942,7 +952,8 @@
         }
       ],
       "rhythm": "前句 aśocyān / anvaśocas 同根复沓；下句 gatāsūn / agatāsūṃś 对偶呼应，开示沉静有力。",
-      "summaryZh": "世尊说：你为不当哀伤之事而悲伤，口中却说着高妙之辞；真正的智者，既不哀死者，也不哀生者。"
+      "summaryZh": "世尊说：你为不当哀伤之事而悲伤，口中却说着高妙之辞；真正的智者，既不哀死者，也不哀生者。",
+      "audio": "audio/verses/gita-2-11.mp3"
     },
     {
       "id": "2.12",
@@ -1026,7 +1037,8 @@
         }
       ],
       "rhythm": "全偈六次否定词 na 交错排布，构成「从未不存在，今后也不会不存在」的雄辩韵律。",
-      "summaryZh": "我从未曾不存在，你与诸王亦然；此后吾等众人，亦绝无不复存在之时。"
+      "summaryZh": "我从未曾不存在，你与诸王亦然；此后吾等众人，亦绝无不复存在之时。",
+      "audio": "audio/verses/gita-2-12.mp3"
     },
     {
       "id": "2.13",
@@ -1105,7 +1117,8 @@
         }
       ],
       "rhythm": "kaumāraṃ / yauvanaṃ / jarā 三个生命阶段逐拍推进，后句以 dhīras tatra na muhyati 稳稳收束。",
-      "summaryZh": "正如灵魂在此身中历经童年、壮年与衰老，其换入他身亦复如是；沉毅之人于此毫不迷惘。"
+      "summaryZh": "正如灵魂在此身中历经童年、壮年与衰老，其换入他身亦复如是；沉毅之人于此毫不迷惘。",
+      "audio": "audio/verses/gita-2-13.mp3"
     },
     {
       "id": "2.14",
@@ -1169,7 +1182,8 @@
         }
       ],
       "rhythm": "上句后半八字连成一个相违释复合词 śītoṣṇasukhaduḥkhadāḥ，诵读如寒暑轮转；下句 titikṣasva 干脆坚定。",
-      "summaryZh": "贡蒂之子，感官触缘带来冷热苦乐，有来有去而无常；忍耐它们吧，婆罗多后裔！"
+      "summaryZh": "贡蒂之子，感官触缘带来冷热苦乐，有来有去而无常；忍耐它们吧，婆罗多后裔！",
+      "audio": "audio/verses/gita-2-14.mp3"
     },
     {
       "id": "2.15",
@@ -1243,7 +1257,8 @@
         }
       ],
       "rhythm": "puruṣaṃ puruṣarṣabha 同词相接如重锤敲响；末句 so 'mṛtatvāya kalpate 舒展上扬。",
-      "summaryZh": "人中豪杰啊，凡不被此等触缘动摇、苦乐如一而心志坚定之人，便堪当不死之境。"
+      "summaryZh": "人中豪杰啊，凡不被此等触缘动摇、苦乐如一而心志坚定之人，便堪当不死之境。",
+      "audio": "audio/verses/gita-2-15.mp3"
     },
     {
       "id": "2.16",
@@ -1322,7 +1337,8 @@
         }
       ],
       "rhythm": "上句对称极工：nāsato vidyate bhāvo / nābhāvo vidyate sataḥ，是梵语哲学箴言典范。",
-      "summaryZh": "非实有者无常存，实有者无断灭；此二者之究竟，已为照见真如者彻观。"
+      "summaryZh": "非实有者无常存，实有者无断灭；此二者之究竟，已为照见真如者彻观。",
+      "audio": "audio/verses/gita-2-16.mp3"
     },
     {
       "id": "2.17",
@@ -1406,7 +1422,8 @@
         }
       ],
       "rhythm": "下句 avyayasyāsya 长元音 ā 衔接紧凑，末拍 kartum arhati 平稳落音。",
-      "summaryZh": "当知周遍一切者乃不灭之体；此不可坏者之毁灭，无任何人所能为。"
+      "summaryZh": "当知周遍一切者乃不灭之体；此不可坏者之毁灭，无任何人所能为。",
+      "audio": "audio/verses/gita-2-17.mp3"
     },
     {
       "id": "2.18",
@@ -1475,7 +1492,8 @@
         }
       ],
       "rhythm": "tasmād yudhyasva bhārata——「是故奋战」，语势骤然挺立。",
-      "summaryZh": "彼永恒、不灭、不可思量之灵体，其所寄诸身皆有尽期；是故奋战吧，婆罗多后裔！"
+      "summaryZh": "彼永恒、不灭、不可思量之灵体，其所寄诸身皆有尽期；是故奋战吧，婆罗多后裔！",
+      "audio": "audio/verses/gita-2-18.mp3"
     },
     {
       "id": "2.19",
@@ -1554,7 +1572,8 @@
         }
       ],
       "rhythm": "末句 nāyaṃ hanti na hanyate 主动与被动仅差一音，读来如钟磐回响。",
-      "summaryZh": "视之为杀者者，视之为被杀者者，二人俱不知真谛：此既不杀，亦不被杀。"
+      "summaryZh": "视之为杀者者，视之为被杀者者，二人俱不知真谛：此既不杀，亦不被杀。",
+      "audio": "audio/verses/gita-2-19.mp3"
     },
     {
       "id": "2.20",
@@ -1643,7 +1662,8 @@
         }
       ],
       "rhythm": "Upajāti 4×11 长拍；ajo / nityaḥ / śāśvato 'yaṃ / purāṇo 连珠颂叹，末句独立处格回环收束。",
-      "summaryZh": "它从未生，亦从未死；既已存在，便不复湮灭。无生、常住、恒久、太古——纵身躯被杀，它亦不被杀。"
+      "summaryZh": "它从未生，亦从未死；既已存在，便不复湮灭。无生、常住、恒久、太古——纵身躯被杀，它亦不被杀。",
+      "audio": "audio/verses/gita-2-20.mp3"
     },
     {
       "id": "2.21",
@@ -1722,7 +1742,8 @@
         }
       ],
       "rhythm": "末句 kathaṃ ... kaṃ ghātayati hanti kam，双 kam 前呼后应，设问凌厉。",
-      "summaryZh": "普莉塔之子，既知它不灭、恒常、无生、不坏，这样的人又怎会杀谁，或使人杀谁？"
+      "summaryZh": "普莉塔之子，既知它不灭、恒常、无生、不坏，这样的人又怎会杀谁，或使人杀谁？",
+      "audio": "audio/verses/gita-2-21.mp3"
     },
     {
       "id": "2.22",
@@ -1816,7 +1837,8 @@
         }
       ],
       "rhythm": "全书最脍炙人口的 Upajāti 譬喻偈：jīrṇāni / navāni / vihāya 在上下两联精准镜像。",
-      "summaryZh": "正如人弃旧衣而取新裳，有身之灵亦弃旧躯而入新体。"
+      "summaryZh": "正如人弃旧衣而取新裳，有身之灵亦弃旧躯而入新体。",
+      "audio": "audio/verses/gita-2-22.mp3"
     },
     {
       "id": "2.23",
@@ -1885,7 +1907,8 @@
         }
       ],
       "rhythm": "刀兵、烈火、流水、疾风四象并排，四个 na 领起四拍，朗诵宜抑扬渐进。",
-      "summaryZh": "兵器不能斩断它，火焰不能焚烧它；清水不能浸润它，疾风不能吹干它。"
+      "summaryZh": "兵器不能斩断它，火焰不能焚烧它；清水不能浸润它，疾风不能吹干它。",
+      "audio": "audio/verses/gita-2-23.mp3"
     },
     {
       "id": "2.24",
@@ -1959,7 +1982,8 @@
         }
       ],
       "rhythm": "一连串 -yo 'yam（avagraha 吞 a）与五个阳性主格颂词，读来如碑铭篆刻。",
-      "summaryZh": "此不可斩、不可焚、不可濡、不可枯；它恒常、遍在、岿然、不动、远古永存。"
+      "summaryZh": "此不可斩、不可焚、不可濡、不可枯；它恒常、遍在、岿然、不动、远古永存。",
+      "audio": "audio/verses/gita-2-24.mp3"
     },
     {
       "id": "2.25",
@@ -2028,7 +2052,8 @@
         }
       ],
       "rhythm": "前三词延续 2.24 的 -o 'yam 排比，末句转为平缓劝勉。",
-      "summaryZh": "据说它未显于形、不可思议、不可变异；是故既如此了知，便不当再为之哀伤。"
+      "summaryZh": "据说它未显于形、不可思议、不可变异；是故既如此了知，便不当再为之哀伤。",
+      "audio": "audio/verses/gita-2-25.mp3"
     },
     {
       "id": "2.26",
@@ -2102,7 +2127,8 @@
         }
       ],
       "rhythm": "退一步假设的论辩节奏：atha cainaṃ ... tathāpi tvaṃ ... 舒缓却毫无回旋余地。",
-      "summaryZh": "纵使你以为它不断出生、不断死去，巨臂者啊，即便如此你也不当为之哀伤。"
+      "summaryZh": "纵使你以为它不断出生、不断死去，巨臂者啊，即便如此你也不当为之哀伤。",
+      "audio": "audio/verses/gita-2-26.mp3"
     },
     {
       "id": "2.27",
@@ -2176,7 +2202,8 @@
         }
       ],
       "rhythm": "jātasya / mṛtasya 与 dhruvo / dhruvaṃ 交叉对仗，回环如宿命。",
-      "summaryZh": "生者必死，死者必生；面对此无可挽回之事，你不应当哀伤。"
+      "summaryZh": "生者必死，死者必生；面对此无可挽回之事，你不应当哀伤。",
+      "audio": "audio/verses/gita-2-27.mp3"
     },
     {
       "id": "2.47",
@@ -2265,7 +2292,8 @@
         }
       ],
       "rhythm": "前句落于 kadācana，后句三个 mā 排比斩钉截铁，连声密度极高（i→y、a+a→ā、-aḥ→-as/-o '、-uḥ→-ur、u→v）。",
-      "summaryZh": "你的本分唯在行事，绝不在果报；莫以果报为行事之因，亦莫执着于不为。"
+      "summaryZh": "你的本分唯在行事，绝不在果报；莫以果报为行事之因，亦莫执着于不为。",
+      "audio": "audio/verses/gita-2-47.mp3"
     },
     {
       "id": "2.48",
@@ -2344,7 +2372,8 @@
         }
       ],
       "rhythm": "前句 kuru karmāṇi 明快有劲；后句 samatvaṃ yoga ucyate 宽和如止水，为 2.47 作注。",
-      "summaryZh": "胜财者啊，舍弃执着、安住瑜伽以行事；于成败之间保持平等，这平等心便称为瑜伽。"
+      "summaryZh": "胜财者啊，舍弃执着、安住瑜伽以行事；于成败之间保持平等，这平等心便称为瑜伽。",
+      "audio": "audio/verses/gita-2-48.mp3"
     }
   ],
   "days": [
@@ -2363,17 +2392,20 @@
         {
           "iast": "dharma",
           "devanagari": "धर्म",
-          "gloss": "法、正道、本分（阳性 a 结尾）"
+          "gloss": "法、正道、本分（阳性 a 结尾）",
+          "audio": "audio/words/w-dharma.mp3"
         },
         {
           "iast": "kṣetra",
           "devanagari": "क्षेत्र",
-          "gloss": "田野、场域（中性 a 结尾）"
+          "gloss": "田野、场域（中性 a 结尾）",
+          "audio": "audio/words/w-kssetra.mp3"
         },
         {
           "iast": "arjuna",
           "devanagari": "अर्जुन",
-          "gloss": "阿周那（阳性，白净者）"
+          "gloss": "阿周那（阳性，白净者）",
+          "audio": "audio/words/w-arjuna.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2404,17 +2436,20 @@
         {
           "iast": "kṛṣṇa",
           "devanagari": "कृष्ण",
-          "gloss": "黑天（阳性，深黑者）"
+          "gloss": "黑天（阳性，深黑者）",
+          "audio": "audio/words/w-kr_ssn_a.mp3"
         },
         {
           "iast": "karma",
           "devanagari": "कर्म",
-          "gloss": "行为、业（中性 -an 词干 karman）"
+          "gloss": "行为、业（中性 -an 词干 karman）",
+          "audio": "audio/words/w-karma.mp3"
         },
         {
           "iast": "guru",
           "devanagari": "गुरु",
-          "gloss": "师长、尊者（阳性 u 结尾）"
+          "gloss": "师长、尊者（阳性 u 结尾）",
+          "audio": "audio/words/w-guru.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2445,17 +2480,20 @@
         {
           "iast": "gaja",
           "devanagari": "गज",
-          "gloss": "象（阳性）"
+          "gloss": "象（阳性）",
+          "audio": "audio/words/w-gaja.mp3"
         },
         {
           "iast": "kāka",
           "devanagari": "काक",
-          "gloss": "乌鸦（阳性）"
+          "gloss": "乌鸦（阳性）",
+          "audio": "audio/words/w-kaaka.mp3"
         },
         {
           "iast": "nara",
           "devanagari": "नर",
-          "gloss": "人（阳性）"
+          "gloss": "人（阳性）",
+          "audio": "audio/words/w-nara.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2486,17 +2524,20 @@
         {
           "iast": "jñāna",
           "devanagari": "ज्ञान",
-          "gloss": "知、智慧（中性）"
+          "gloss": "知、智慧（中性）",
+          "audio": "audio/words/w-jnyaana.mp3"
         },
         {
           "iast": "jala",
           "devanagari": "जल",
-          "gloss": "水（中性）"
+          "gloss": "水（中性）",
+          "audio": "audio/words/w-jala.mp3"
         },
         {
           "iast": "citta",
           "devanagari": "चित्त",
-          "gloss": "心意（中性）"
+          "gloss": "心意（中性）",
+          "audio": "audio/words/w-citta.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2527,17 +2568,20 @@
         {
           "iast": "deva",
           "devanagari": "देव",
-          "gloss": "天神（阳性）"
+          "gloss": "天神（阳性）",
+          "audio": "audio/words/w-deva.mp3"
         },
         {
           "iast": "dāna",
           "devanagari": "दान",
-          "gloss": "布施、赠予（中性）"
+          "gloss": "布施、赠予（中性）",
+          "audio": "audio/words/w-daana.mp3"
         },
         {
           "iast": "tvam",
           "devanagari": "त्वम्",
-          "gloss": "你（代词主格 2sg.）"
+          "gloss": "你（代词主格 2sg.）",
+          "audio": "audio/words/w-tvam.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2568,17 +2612,20 @@
         {
           "iast": "phala",
           "devanagari": "फल",
-          "gloss": "果实、果报（中性）"
+          "gloss": "果实、果报（中性）",
+          "audio": "audio/words/w-phala.mp3"
         },
         {
           "iast": "putra",
           "devanagari": "पुत्र",
-          "gloss": "儿子（阳性）"
+          "gloss": "儿子（阳性）",
+          "audio": "audio/words/w-putra.mp3"
         },
         {
           "iast": "bhakti",
           "devanagari": "भक्ति",
-          "gloss": "虔信、奉献（阴性 i 结尾）"
+          "gloss": "虔信、奉献（阴性 i 结尾）",
+          "audio": "audio/words/w-bhakti.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2609,17 +2656,20 @@
         {
           "iast": "yoga",
           "devanagari": "योग",
-          "gloss": "相应、瑜伽（阳性）"
+          "gloss": "相应、瑜伽（阳性）",
+          "audio": "audio/words/w-yoga.mp3"
         },
         {
           "iast": "loka",
           "devanagari": "लोक",
-          "gloss": "世间、世界（阳性）"
+          "gloss": "世间、世界（阳性）",
+          "audio": "audio/words/w-loka.mp3"
         },
         {
           "iast": "śoka",
           "devanagari": "शोक",
-          "gloss": "忧愁、悲伤（阳性）"
+          "gloss": "忧愁、悲伤（阳性）",
+          "audio": "audio/words/w-shoka.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2650,17 +2700,20 @@
         {
           "iast": "devaḥ",
           "devanagari": "देवः",
-          "gloss": "天神（主格单数 -aḥ）"
+          "gloss": "天神（主格单数 -aḥ）",
+          "audio": "audio/words/w-devah_.mp3"
         },
         {
           "iast": "devam",
           "devanagari": "देवम्",
-          "gloss": "天神（宾格单数 -am）"
+          "gloss": "天神（宾格单数 -am）",
+          "audio": "audio/words/w-devam.mp3"
         },
         {
           "iast": "kṣetre",
           "devanagari": "क्षेत्रे",
-          "gloss": "在场域中（处格单数 -e）"
+          "gloss": "在场域中（处格单数 -e）",
+          "audio": "audio/words/w-kssetre.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2691,17 +2744,20 @@
         {
           "iast": "kṣ",
           "devanagari": "क्ष्",
-          "gloss": "连写：k + ṣ（क्ष）"
+          "gloss": "连写：k + ṣ（क्ष）",
+          "audio": "audio/words/w-kss.mp3"
         },
         {
           "iast": "jñ",
           "devanagari": "ज्ञ्",
-          "gloss": "连写：j + ñ（ज्ञ）"
+          "gloss": "连写：j + ñ（ज्ञ）",
+          "audio": "audio/words/w-jny.mp3"
         },
         {
           "iast": "śr",
           "devanagari": "श्र्",
-          "gloss": "连写：ś + r（श्र）"
+          "gloss": "连写：ś + r（श्र）",
+          "audio": "audio/words/w-shr.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2732,32 +2788,38 @@
         {
           "iast": "dharma",
           "devanagari": "धर्म",
-          "gloss": "法、正道、本分（阳性 a 结尾）"
+          "gloss": "法、正道、本分（阳性 a 结尾）",
+          "audio": "audio/words/w-dharma.mp3"
         },
         {
           "iast": "kṣetra",
           "devanagari": "क्षेत्र",
-          "gloss": "田野、场域（中性 a 结尾）"
+          "gloss": "田野、场域（中性 a 结尾）",
+          "audio": "audio/words/w-kssetra.mp3"
         },
         {
           "iast": "arjuna",
           "devanagari": "अर्जुन",
-          "gloss": "阿周那（阳性，白净者）"
+          "gloss": "阿周那（阳性，白净者）",
+          "audio": "audio/words/w-arjuna.mp3"
         },
         {
           "iast": "kṛṣṇa",
           "devanagari": "कृष्ण",
-          "gloss": "黑天（阳性，深黑者）"
+          "gloss": "黑天（阳性，深黑者）",
+          "audio": "audio/words/w-kr_ssn_a.mp3"
         },
         {
           "iast": "jñāna",
           "devanagari": "ज्ञान",
-          "gloss": "知、智慧（中性）"
+          "gloss": "知、智慧（中性）",
+          "audio": "audio/words/w-jnyaana.mp3"
         },
         {
           "iast": "devaḥ",
           "devanagari": "देवः",
-          "gloss": "天神（主格单数 -aḥ）"
+          "gloss": "天神（主格单数 -aḥ）",
+          "audio": "audio/words/w-devah_.mp3"
         }
       ],
       "wordsSource": "review",
@@ -2788,17 +2850,20 @@
         {
           "iast": "devaḥ",
           "devanagari": "देवः",
-          "gloss": "天神（主格单数 -aḥ）"
+          "gloss": "天神（主格单数 -aḥ）",
+          "audio": "audio/words/w-devah_.mp3"
         },
         {
           "iast": "arjunaḥ",
           "devanagari": "अर्जुनः",
-          "gloss": "阿周那（主格单数 -aḥ）"
+          "gloss": "阿周那（主格单数 -aḥ）",
+          "audio": "audio/words/w-arjunah_.mp3"
         },
         {
           "iast": "kṛṣṇaḥ",
           "devanagari": "कृष्णः",
-          "gloss": "黑天（主格单数 -aḥ）"
+          "gloss": "黑天（主格单数 -aḥ）",
+          "audio": "audio/words/w-kr_ssn_ah_.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2829,17 +2894,20 @@
         {
           "iast": "devam",
           "devanagari": "देवम्",
-          "gloss": "天神（宾格单数 -am）"
+          "gloss": "天神（宾格单数 -am）",
+          "audio": "audio/words/w-devam.mp3"
         },
         {
           "iast": "dharmam",
           "devanagari": "धर्मम्",
-          "gloss": "法（宾格单数 -am）"
+          "gloss": "法（宾格单数 -am）",
+          "audio": "audio/words/w-dharmam.mp3"
         },
         {
           "iast": "phalam",
           "devanagari": "फलम्",
-          "gloss": "果实（中性主/宾格 -am）"
+          "gloss": "果实（中性主/宾格 -am）",
+          "audio": "audio/words/w-phalam.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2870,17 +2938,20 @@
         {
           "iast": "devena",
           "devanagari": "देवेन",
-          "gloss": "由天神（具格单数 -ena）"
+          "gloss": "由天神（具格单数 -ena）",
+          "audio": "audio/words/w-devena.mp3"
         },
         {
           "iast": "yogena",
           "devanagari": "योगेन",
-          "gloss": "借由瑜伽（具格单数 -ena）"
+          "gloss": "借由瑜伽（具格单数 -ena）",
+          "audio": "audio/words/w-yogena.mp3"
         },
         {
           "iast": "dharmeṇa",
           "devanagari": "धर्मेण",
-          "gloss": "依法（具格，受 r 影响变 -eṇa）"
+          "gloss": "依法（具格，受 r 影响变 -eṇa）",
+          "audio": "audio/words/w-dharmen_a.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2911,17 +2982,20 @@
         {
           "iast": "devasya",
           "devanagari": "देवस्य",
-          "gloss": "天神的（属格单数 -asya）"
+          "gloss": "天神的（属格单数 -asya）",
+          "audio": "audio/words/w-devasya.mp3"
         },
         {
           "iast": "dharmasya",
           "devanagari": "धर्मस्य",
-          "gloss": "法的（属格单数 -asya）"
+          "gloss": "法的（属格单数 -asya）",
+          "audio": "audio/words/w-dharmasya.mp3"
         },
         {
           "iast": "arjunasya",
           "devanagari": "अर्जुनस्य",
-          "gloss": "阿周那的（属格单数 -asya）"
+          "gloss": "阿周那的（属格单数 -asya）",
+          "audio": "audio/words/w-arjunasya.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2952,17 +3026,20 @@
         {
           "iast": "deve",
           "devanagari": "देवे",
-          "gloss": "在天神之中（处格单数 -e）"
+          "gloss": "在天神之中（处格单数 -e）",
+          "audio": "audio/words/w-deve.mp3"
         },
         {
           "iast": "kṣetre",
           "devanagari": "क्षेत्रे",
-          "gloss": "在场域中（处格单数 -e）"
+          "gloss": "在场域中（处格单数 -e）",
+          "audio": "audio/words/w-kssetre.mp3"
         },
         {
           "iast": "dharmakṣetre",
           "devanagari": "धर्मक्षेत्रे",
-          "gloss": "在法之原野中（处格 -e）"
+          "gloss": "在法之原野中（处格 -e）",
+          "audio": "audio/words/w-dharmakssetre.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -2995,27 +3072,32 @@
         {
           "iast": "devaḥ",
           "devanagari": "देवः",
-          "gloss": "天神（主格单数 -aḥ）"
+          "gloss": "天神（主格单数 -aḥ）",
+          "audio": "audio/words/w-devah_.mp3"
         },
         {
           "iast": "devam",
           "devanagari": "देवम्",
-          "gloss": "天神（宾格单数 -am）"
+          "gloss": "天神（宾格单数 -am）",
+          "audio": "audio/words/w-devam.mp3"
         },
         {
           "iast": "devena",
           "devanagari": "देवेन",
-          "gloss": "由天神（具格单数 -ena）"
+          "gloss": "由天神（具格单数 -ena）",
+          "audio": "audio/words/w-devena.mp3"
         },
         {
           "iast": "devasya",
           "devanagari": "देवस्य",
-          "gloss": "天神的（属格单数 -asya）"
+          "gloss": "天神的（属格单数 -asya）",
+          "audio": "audio/words/w-devasya.mp3"
         },
         {
           "iast": "deve",
           "devanagari": "देवे",
-          "gloss": "在天神之中（处格单数 -e）"
+          "gloss": "在天神之中（处格单数 -e）",
+          "audio": "audio/words/w-deve.mp3"
         }
       ],
       "wordsSource": "review",
@@ -3048,17 +3130,20 @@
         {
           "iast": "asti",
           "devanagari": "अस्ति",
-          "gloss": "是、在（√as 3sg.）"
+          "gloss": "是、在（√as 3sg.）",
+          "audio": "audio/words/w-asti.mp3"
         },
         {
           "iast": "santi",
           "devanagari": "सन्ति",
-          "gloss": "是、在（√as 3pl.）"
+          "gloss": "是、在（√as 3pl.）",
+          "audio": "audio/words/w-santi.mp3"
         },
         {
           "iast": "asmi",
           "devanagari": "अस्मि",
-          "gloss": "我是（√as 1sg.）"
+          "gloss": "我是（√as 1sg.）",
+          "audio": "audio/words/w-asmi.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3091,17 +3176,20 @@
         {
           "iast": "bhavati",
           "devanagari": "भवति",
-          "gloss": "成为、发生（√bhū 3sg.）"
+          "gloss": "成为、发生（√bhū 3sg.）",
+          "audio": "audio/words/w-bhavati.mp3"
         },
         {
           "iast": "bhavanti",
           "devanagari": "भवन्ति",
-          "gloss": "成为、发生（√bhū 3pl.）"
+          "gloss": "成为、发生（√bhū 3pl.）",
+          "audio": "audio/words/w-bhavanti.mp3"
         },
         {
           "iast": "bhūḥ",
           "devanagari": "भूः",
-          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）"
+          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）",
+          "audio": "audio/words/w-bhuuh_.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3134,17 +3222,20 @@
         {
           "iast": "ca",
           "devanagari": "च",
-          "gloss": "与、及（不变词）"
+          "gloss": "与、及（不变词）",
+          "audio": "audio/words/w-ca.mp3"
         },
         {
           "iast": "eva",
           "devanagari": "एव",
-          "gloss": "正、唯独（不变词）"
+          "gloss": "正、唯独（不变词）",
+          "audio": "audio/words/w-eva.mp3"
         },
         {
           "iast": "iti",
           "devanagari": "इति",
-          "gloss": "引语收束词「如是」（不变词）"
+          "gloss": "引语收束词「如是」（不变词）",
+          "audio": "audio/words/w-iti.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3177,27 +3268,32 @@
         {
           "iast": "dharmakṣetre",
           "devanagari": "धर्मक्षेत्रे",
-          "gloss": "在法之原野中（处格 -e）"
+          "gloss": "在法之原野中（处格 -e）",
+          "audio": "audio/words/w-dharmakssetre.mp3"
         },
         {
           "iast": "kurukṣetre",
           "devanagari": "कुरुक्षेत्रे",
-          "gloss": "在俱卢之野中（处格单数）"
+          "gloss": "在俱卢之野中（处格单数）",
+          "audio": "audio/words/w-kurukssetre.mp3"
         },
         {
           "iast": "samavetāḥ",
           "devanagari": "समवेताः",
-          "gloss": "已云集者（主格复数）"
+          "gloss": "已云集者（主格复数）",
+          "audio": "audio/words/w-samavetaah_.mp3"
         },
         {
           "iast": "yuyutsavaḥ",
           "devanagari": "युयुत्सवः",
-          "gloss": "欲战者（主格复数）"
+          "gloss": "欲战者（主格复数）",
+          "audio": "audio/words/w-yuyutsavah_.mp3"
         },
         {
           "iast": "pāṇḍavāḥ",
           "devanagari": "पाण्डवाः",
-          "gloss": "般度诸子（主格复数）"
+          "gloss": "般度诸子（主格复数）",
+          "audio": "audio/words/w-paan_d_avaah_.mp3"
         }
       ],
       "wordsSource": "review",
@@ -3230,17 +3326,20 @@
         {
           "iast": "devī",
           "devanagari": "देवी",
-          "gloss": "女神（阴性 -ī）"
+          "gloss": "女神（阴性 -ī）",
+          "audio": "audio/words/w-devii.mp3"
         },
         {
           "iast": "nadī",
           "devanagari": "नदी",
-          "gloss": "河流（阴性 -ī）"
+          "gloss": "河流（阴性 -ī）",
+          "audio": "audio/words/w-nadii.mp3"
         },
         {
           "iast": "kathā",
           "devanagari": "कथा",
-          "gloss": "故事、宣说（阴性 -ā）"
+          "gloss": "故事、宣说（阴性 -ā）",
+          "audio": "audio/words/w-kathaa.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3273,17 +3372,20 @@
         {
           "iast": "agni",
           "devanagari": "अग्नि",
-          "gloss": "火（阳性 -i）"
+          "gloss": "火（阳性 -i）",
+          "audio": "audio/words/w-agni.mp3"
         },
         {
           "iast": "vāyu",
           "devanagari": "वायु",
-          "gloss": "风（阳性 -u）"
+          "gloss": "风（阳性 -u）",
+          "audio": "audio/words/w-vaayu.mp3"
         },
         {
           "iast": "madhu",
           "devanagari": "मधु",
-          "gloss": "蜜（中性 -u）"
+          "gloss": "蜜（中性 -u）",
+          "audio": "audio/words/w-madhu.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3316,17 +3418,20 @@
         {
           "iast": "phalam",
           "devanagari": "फलम्",
-          "gloss": "果实（中性主/宾格 -am）"
+          "gloss": "果实（中性主/宾格 -am）",
+          "audio": "audio/words/w-phalam.mp3"
         },
         {
           "iast": "karma",
           "devanagari": "कर्म",
-          "gloss": "行为、业（中性 -an 词干 karman）"
+          "gloss": "行为、业（中性 -an 词干 karman）",
+          "audio": "audio/words/w-karma.mp3"
         },
         {
           "iast": "jñānam",
           "devanagari": "ज्ञानम्",
-          "gloss": "智慧（中性主/宾格 -am）"
+          "gloss": "智慧（中性主/宾格 -am）",
+          "audio": "audio/words/w-jnyaanam.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3359,12 +3464,14 @@
         {
           "iast": "kurukṣetra",
           "devanagari": "कुरुक्षेत्र",
-          "gloss": "俱卢之野（中性复合词）"
+          "gloss": "俱卢之野（中性复合词）",
+          "audio": "audio/words/w-kurukssetra.mp3"
         },
         {
           "iast": "dharmakṣetra",
           "devanagari": "धर्मक्षेत्र",
-          "gloss": "法之原野（中性复合词）"
+          "gloss": "法之原野（中性复合词）",
+          "audio": "audio/words/w-dharmakssetra.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3397,17 +3504,20 @@
         {
           "iast": "karmaphala",
           "devanagari": "कर्मफल",
-          "gloss": "行为之果（依主释复合词）"
+          "gloss": "行为之果（依主释复合词）",
+          "audio": "audio/words/w-karmaphala.mp3"
         },
         {
           "iast": "jñānayoga",
           "devanagari": "ज्ञानयोग",
-          "gloss": "智慧瑜伽（依主释复合词）"
+          "gloss": "智慧瑜伽（依主释复合词）",
+          "audio": "audio/words/w-jnyaanayoga.mp3"
         },
         {
           "iast": "bhaktiyoga",
           "devanagari": "भक्तियोग",
-          "gloss": "虔信瑜伽（依主释复合词）"
+          "gloss": "虔信瑜伽（依主释复合词）",
+          "audio": "audio/words/w-bhaktiyoga.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3440,12 +3550,14 @@
         {
           "iast": "samavetāḥ",
           "devanagari": "समवेताः",
-          "gloss": "已云集者（主格复数）"
+          "gloss": "已云集者（主格复数）",
+          "audio": "audio/words/w-samavetaah_.mp3"
         },
         {
           "iast": "yuyutsavaḥ",
           "devanagari": "युयुत्सवः",
-          "gloss": "欲战者（主格复数）"
+          "gloss": "欲战者（主格复数）",
+          "audio": "audio/words/w-yuyutsavah_.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3478,17 +3590,20 @@
         {
           "iast": "māmakāḥ",
           "devanagari": "मामकाः",
-          "gloss": "我之子辈（主格复数）"
+          "gloss": "我之子辈（主格复数）",
+          "audio": "audio/words/w-maamakaah_.mp3"
         },
         {
           "iast": "pāṇḍavāḥ",
           "devanagari": "पाण्डवाः",
-          "gloss": "般度诸子（主格复数）"
+          "gloss": "般度诸子（主格复数）",
+          "audio": "audio/words/w-paan_d_avaah_.mp3"
         },
         {
           "iast": "sañjaya",
           "devanagari": "सञ्जय",
-          "gloss": "三阇耶啊！（呼格单数）"
+          "gloss": "三阇耶啊！（呼格单数）",
+          "audio": "audio/words/w-sanyjaya.mp3"
         }
       ],
       "wordsSource": "assigned",
@@ -3521,17 +3636,20 @@
         {
           "iast": "kurukṣetre",
           "devanagari": "कुरुक्षेत्रे",
-          "gloss": "在俱卢之野中（处格单数）"
+          "gloss": "在俱卢之野中（处格单数）",
+          "audio": "audio/words/w-kurukssetre.mp3"
         },
         {
           "iast": "kuru",
           "devanagari": "कुरु",
-          "gloss": "去做！（√kṛ 命令式 2sg.）"
+          "gloss": "去做！（√kṛ 命令式 2sg.）",
+          "audio": "audio/words/w-kuru.mp3"
         },
         {
           "iast": "kṣetra",
           "devanagari": "क्षेत्र",
-          "gloss": "田野、场域（中性 a 结尾）"
+          "gloss": "田野、场域（中性 a 结尾）",
+          "audio": "audio/words/w-kssetra.mp3"
         }
       ],
       "wordsSource": "review",
@@ -3564,17 +3682,20 @@
         {
           "iast": "pāṇḍavāḥ",
           "devanagari": "पाण्डवाः",
-          "gloss": "般度诸子（主格复数）"
+          "gloss": "般度诸子（主格复数）",
+          "audio": "audio/words/w-paan_d_avaah_.mp3"
         },
         {
           "iast": "māmakāḥ",
           "devanagari": "मामकाः",
-          "gloss": "我之子辈（主格复数）"
+          "gloss": "我之子辈（主格复数）",
+          "audio": "audio/words/w-maamakaah_.mp3"
         },
         {
           "iast": "sañjaya",
           "devanagari": "सञ्जय",
-          "gloss": "三阇耶啊！（呼格单数）"
+          "gloss": "三阇耶啊！（呼格单数）",
+          "audio": "audio/words/w-sanyjaya.mp3"
         }
       ],
       "wordsSource": "review",
@@ -3607,17 +3728,20 @@
         {
           "iast": "dharmakṣetre",
           "devanagari": "धर्मक्षेत्रे",
-          "gloss": "在法之原野中（处格 -e）"
+          "gloss": "在法之原野中（处格 -e）",
+          "audio": "audio/words/w-dharmakssetre.mp3"
         },
         {
           "iast": "kurukṣetre",
           "devanagari": "कुरुक्षेत्रे",
-          "gloss": "在俱卢之野中（处格单数）"
+          "gloss": "在俱卢之野中（处格单数）",
+          "audio": "audio/words/w-kurukssetre.mp3"
         },
         {
           "iast": "pāṇḍavāś",
           "devanagari": "पाण्डवाश्",
-          "gloss": "般度诸子（c 前腭化形）"
+          "gloss": "般度诸子（c 前腭化形）",
+          "audio": "audio/words/w-paan_d_avaash.mp3"
         }
       ],
       "wordsSource": "review",
@@ -3648,17 +3772,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "te",
           "devanagari": "ते",
-          "gloss": "你的（属格/为格 2sg.）"
+          "gloss": "你的（属格/为格 2sg.）",
+          "audio": "audio/words/w-te.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3689,17 +3816,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "eva",
           "devanagari": "एव",
-          "gloss": "正、唯独（不变词）"
+          "gloss": "正、唯独（不变词）",
+          "audio": "audio/words/w-eva.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3730,17 +3860,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "phaleṣu",
           "devanagari": "फलेषु",
-          "gloss": "于果报中（处格复数）"
+          "gloss": "于果报中（处格复数）",
+          "audio": "audio/words/w-phalessu.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3771,17 +3904,20 @@
         {
           "iast": "mā",
           "devanagari": "मा",
-          "gloss": "切莫（禁止不变词）"
+          "gloss": "切莫（禁止不变词）",
+          "audio": "audio/words/w-maa.mp3"
         },
         {
           "iast": "phaleṣu",
           "devanagari": "फलेषु",
-          "gloss": "于果报中（处格复数）"
+          "gloss": "于果报中（处格复数）",
+          "audio": "audio/words/w-phalessu.mp3"
         },
         {
           "iast": "kadācana",
           "devanagari": "कदाचन",
-          "gloss": "绝不、在任何时候"
+          "gloss": "绝不、在任何时候",
+          "audio": "audio/words/w-kadaacana.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3812,17 +3948,20 @@
         {
           "iast": "karma",
           "devanagari": "कर्म",
-          "gloss": "行为、业（中性 -an 词干 karman）"
+          "gloss": "行为、业（中性 -an 词干 karman）",
+          "audio": "audio/words/w-karma.mp3"
         },
         {
           "iast": "phala",
           "devanagari": "फल",
-          "gloss": "果实、果报（中性）"
+          "gloss": "果实、果报（中性）",
+          "audio": "audio/words/w-phala.mp3"
         },
         {
           "iast": "karmaphalahetuḥ",
           "devanagari": "कर्मफलहेतुः",
-          "gloss": "行为之果的动因（三层复合）"
+          "gloss": "行为之果的动因（三层复合）",
+          "audio": "audio/words/w-karmaphalahetuh_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3853,17 +3992,20 @@
         {
           "iast": "saṅgaḥ",
           "devanagari": "सङ्गः",
-          "gloss": "执着（主格单数）"
+          "gloss": "执着（主格单数）",
+          "audio": "audio/words/w-sanggah_.mp3"
         },
         {
           "iast": "astu",
           "devanagari": "अस्तु",
-          "gloss": "愿有、存在（√as 命令式 3sg.）"
+          "gloss": "愿有、存在（√as 命令式 3sg.）",
+          "audio": "audio/words/w-astu.mp3"
         },
         {
           "iast": "akarmaṇi",
           "devanagari": "अकर्मणि",
-          "gloss": "于不作为中（处格单数）"
+          "gloss": "于不作为中（处格单数）",
+          "audio": "audio/words/w-akarman_i.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3894,17 +4036,20 @@
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "phaleṣu",
           "devanagari": "फलेषु",
-          "gloss": "于果报中（处格复数）"
+          "gloss": "于果报中（处格复数）",
+          "audio": "audio/words/w-phalessu.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3935,17 +4080,20 @@
         {
           "iast": "karmaphalahetuḥ",
           "devanagari": "कर्मफलहेतुः",
-          "gloss": "行为之果的动因（三层复合）"
+          "gloss": "行为之果的动因（三层复合）",
+          "audio": "audio/words/w-karmaphalahetuh_.mp3"
         },
         {
           "iast": "bhūḥ",
           "devanagari": "भूः",
-          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）"
+          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）",
+          "audio": "audio/words/w-bhuuh_.mp3"
         },
         {
           "iast": "mā",
           "devanagari": "मा",
-          "gloss": "切莫（禁止不变词）"
+          "gloss": "切莫（禁止不变词）",
+          "audio": "audio/words/w-maa.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -3976,17 +4124,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "saṅgaḥ",
           "devanagari": "सङ्गः",
-          "gloss": "执着（主格单数）"
+          "gloss": "执着（主格单数）",
+          "audio": "audio/words/w-sanggah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4017,17 +4168,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "karmaphalahetuḥ",
           "devanagari": "कर्मफलहेतुः",
-          "gloss": "行为之果的动因（三层复合）"
+          "gloss": "行为之果的动因（三层复合）",
+          "audio": "audio/words/w-karmaphalahetuh_.mp3"
         },
         {
           "iast": "akarmaṇi",
           "devanagari": "अकर्मणि",
-          "gloss": "于不作为中（处格单数）"
+          "gloss": "于不作为中（处格单数）",
+          "audio": "audio/words/w-akarman_i.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4058,17 +4212,20 @@
         {
           "iast": "kṛpayā",
           "devanagari": "कृपया",
-          "gloss": "出于悲悯（具格单数阴性）"
+          "gloss": "出于悲悯（具格单数阴性）",
+          "audio": "audio/words/w-kr_payaa.mp3"
         },
         {
           "iast": "āviṣṭam",
           "devanagari": "आविष्टम्",
-          "gloss": "被笼罩者（宾格过去分词）"
+          "gloss": "被笼罩者（宾格过去分词）",
+          "audio": "audio/words/w-aavisst_am.mp3"
         },
         {
           "iast": "dṛṣṭvā",
           "devanagari": "दृष्ट्वा",
-          "gloss": "见已（√dṛś 绝对分词）"
+          "gloss": "见已（√dṛś 绝对分词）",
+          "audio": "audio/words/w-dr_sst_vaa.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4099,17 +4256,20 @@
         {
           "iast": "viṣīdantam",
           "devanagari": "विषीदन्तम्",
-          "gloss": "沮丧者（宾格现在分词）"
+          "gloss": "沮丧者（宾格现在分词）",
+          "audio": "audio/words/w-vissiidantam.mp3"
         },
         {
           "iast": "uvāca",
           "devanagari": "उवाच",
-          "gloss": "说道（√vac 完成时 3sg.）"
+          "gloss": "说道（√vac 完成时 3sg.）",
+          "audio": "audio/words/w-uvaaca.mp3"
         },
         {
           "iast": "madhusūdanaḥ",
           "devanagari": "मधुसूदनः",
-          "gloss": "黑天（灭蜜魔者，主格）"
+          "gloss": "黑天（灭蜜魔者，主格）",
+          "audio": "audio/words/w-madhusuudanah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4140,17 +4300,20 @@
         {
           "iast": "kutaḥ",
           "devanagari": "कुतः",
-          "gloss": "从何而来（疑问不变词）"
+          "gloss": "从何而来（疑问不变词）",
+          "audio": "audio/words/w-kutah_.mp3"
         },
         {
           "iast": "kaśmalam",
           "devanagari": "कश्मलम्",
-          "gloss": "迷惘、怯懦（中性主格）"
+          "gloss": "迷惘、怯懦（中性主格）",
+          "audio": "audio/words/w-kashmalam.mp3"
         },
         {
           "iast": "viṣame",
           "devanagari": "विषमे",
-          "gloss": "于危急处（处格单数）"
+          "gloss": "于危急处（处格单数）",
+          "audio": "audio/words/w-vissame.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4181,17 +4344,20 @@
         {
           "iast": "kaśmalam",
           "devanagari": "कश्मलम्",
-          "gloss": "迷惘、怯懦（中性主格）"
+          "gloss": "迷惘、怯懦（中性主格）",
+          "audio": "audio/words/w-kashmalam.mp3"
         },
         {
           "iast": "āviṣṭam",
           "devanagari": "आविष्टम्",
-          "gloss": "被笼罩者（宾格过去分词）"
+          "gloss": "被笼罩者（宾格过去分词）",
+          "audio": "audio/words/w-aavisst_am.mp3"
         },
         {
           "iast": "viṣīdantam",
           "devanagari": "विषीदन्तम्",
-          "gloss": "沮丧者（宾格现在分词）"
+          "gloss": "沮丧者（宾格现在分词）",
+          "audio": "audio/words/w-vissiidantam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4222,17 +4388,20 @@
         {
           "iast": "klaibyam",
           "devanagari": "क्लैब्यम्",
-          "gloss": "懦弱（宾格单数中性）"
+          "gloss": "懦弱（宾格单数中性）",
+          "audio": "audio/words/w-klaibyam.mp3"
         },
         {
           "iast": "tyaktvā",
           "devanagari": "त्यक्त्वा",
-          "gloss": "舍弃已（√tyaj 绝对分词）"
+          "gloss": "舍弃已（√tyaj 绝对分词）",
+          "audio": "audio/words/w-tyaktvaa.mp3"
         },
         {
           "iast": "uttiṣṭha",
           "devanagari": "उत्तिष्ठ",
-          "gloss": "站起来！（ud-√sthā 命令式）"
+          "gloss": "站起来！（ud-√sthā 命令式）",
+          "audio": "audio/words/w-uttisst_ha.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4263,17 +4432,20 @@
         {
           "iast": "tyaktvā",
           "devanagari": "त्यक्त्वा",
-          "gloss": "舍弃已（√tyaj 绝对分词）"
+          "gloss": "舍弃已（√tyaj 绝对分词）",
+          "audio": "audio/words/w-tyaktvaa.mp3"
         },
         {
           "iast": "uttiṣṭha",
           "devanagari": "उत्तिष्ठ",
-          "gloss": "站起来！（ud-√sthā 命令式）"
+          "gloss": "站起来！（ud-√sthā 命令式）",
+          "audio": "audio/words/w-uttisst_ha.mp3"
         },
         {
           "iast": "kuru",
           "devanagari": "कुरु",
-          "gloss": "去做！（√kṛ 命令式 2sg.）"
+          "gloss": "去做！（√kṛ 命令式 2sg.）",
+          "audio": "audio/words/w-kuru.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4304,17 +4476,20 @@
         {
           "iast": "bhīṣmam",
           "devanagari": "भीष्मम्",
-          "gloss": "毗湿摩（宾格单数）"
+          "gloss": "毗湿摩（宾格单数）",
+          "audio": "audio/words/w-bhiissmam.mp3"
         },
         {
           "iast": "saṅkhye",
           "devanagari": "सङ्ख्ये",
-          "gloss": "于战场中（处格单数）"
+          "gloss": "于战场中（处格单数）",
+          "audio": "audio/words/w-sangkhye.mp3"
         },
         {
           "iast": "pūjārhau",
           "devanagari": "पूजार्हौ",
-          "gloss": "堪受敬拜之二位（双数）"
+          "gloss": "堪受敬拜之二位（双数）",
+          "audio": "audio/words/w-puujaarhau.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4345,17 +4520,20 @@
         {
           "iast": "madhusūdanaḥ",
           "devanagari": "मधुसूदनः",
-          "gloss": "黑天（灭蜜魔者，主格）"
+          "gloss": "黑天（灭蜜魔者，主格）",
+          "audio": "audio/words/w-madhusuudanah_.mp3"
         },
         {
           "iast": "pūjārhau",
           "devanagari": "पूजार्हौ",
-          "gloss": "堪受敬拜之二位（双数）"
+          "gloss": "堪受敬拜之二位（双数）",
+          "audio": "audio/words/w-puujaarhau.mp3"
         },
         {
           "iast": "saṅkhye",
           "devanagari": "सङ्ख्ये",
-          "gloss": "于战场中（处格单数）"
+          "gloss": "于战场中（处格单数）",
+          "audio": "audio/words/w-sangkhye.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4386,17 +4564,20 @@
         {
           "iast": "gurūn",
           "devanagari": "गुरून्",
-          "gloss": "师长们（宾格复数）"
+          "gloss": "师长们（宾格复数）",
+          "audio": "audio/words/w-guruun.mp3"
         },
         {
           "iast": "bhaikṣyam",
           "devanagari": "भैक्ष्यम्",
-          "gloss": "乞食（宾格单数中性）"
+          "gloss": "乞食（宾格单数中性）",
+          "audio": "audio/words/w-bhaikssyam.mp3"
         },
         {
           "iast": "bhogān",
           "devanagari": "भोगान्",
-          "gloss": "享乐（宾格复数）"
+          "gloss": "享乐（宾格复数）",
+          "audio": "audio/words/w-bhogaan.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4432,17 +4613,20 @@
         {
           "iast": "uvāca",
           "devanagari": "उवाच",
-          "gloss": "说道（√vac 完成时 3sg.）"
+          "gloss": "说道（√vac 完成时 3sg.）",
+          "audio": "audio/words/w-uvaaca.mp3"
         },
         {
           "iast": "kaśmalam",
           "devanagari": "कश्मलम्",
-          "gloss": "迷惘、怯懦（中性主格）"
+          "gloss": "迷惘、怯懦（中性主格）",
+          "audio": "audio/words/w-kashmalam.mp3"
         },
         {
           "iast": "uttiṣṭha",
           "devanagari": "उत्तिष्ठ",
-          "gloss": "站起来！（ud-√sthā 命令式）"
+          "gloss": "站起来！（ud-√sthā 命令式）",
+          "audio": "audio/words/w-uttisst_ha.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4473,17 +4657,20 @@
         {
           "iast": "aśocyān",
           "devanagari": "अशोच्यान्",
-          "gloss": "不当哀伤者（宾格复数）"
+          "gloss": "不当哀伤者（宾格复数）",
+          "audio": "audio/words/w-ashocyaan.mp3"
         },
         {
           "iast": "paṇḍitāḥ",
           "devanagari": "पण्डिताः",
-          "gloss": "智者们（主格复数）"
+          "gloss": "智者们（主格复数）",
+          "audio": "audio/words/w-pan_d_itaah_.mp3"
         },
         {
           "iast": "gatāsūn",
           "devanagari": "गतासून्",
-          "gloss": "死者/气绝者（宾格复数）"
+          "gloss": "死者/气绝者（宾格复数）",
+          "audio": "audio/words/w-gataasuun.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4514,17 +4701,20 @@
         {
           "iast": "viṣīdantam",
           "devanagari": "विषीदन्तम्",
-          "gloss": "沮丧者（宾格现在分词）"
+          "gloss": "沮丧者（宾格现在分词）",
+          "audio": "audio/words/w-vissiidantam.mp3"
         },
         {
           "iast": "aśocyān",
           "devanagari": "अशोच्यान्",
-          "gloss": "不当哀伤者（宾格复数）"
+          "gloss": "不当哀伤者（宾格复数）",
+          "audio": "audio/words/w-ashocyaan.mp3"
         },
         {
           "iast": "paṇḍitāḥ",
           "devanagari": "पण्डिताः",
-          "gloss": "智者们（主格复数）"
+          "gloss": "智者们（主格复数）",
+          "audio": "audio/words/w-pan_d_itaah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4555,17 +4745,20 @@
         {
           "iast": "janādhipāḥ",
           "devanagari": "जनाधिपाः",
-          "gloss": "诸王/万民之主（依主释）"
+          "gloss": "诸王/万民之主（依主释）",
+          "audio": "audio/words/w-janaadhipaah_.mp3"
         },
         {
           "iast": "bhaviṣyāmaḥ",
           "devanagari": "भविष्यामः",
-          "gloss": "我们将存在（√bhū 将来时）"
+          "gloss": "我们将存在（√bhū 将来时）",
+          "audio": "audio/words/w-bhavissyaamah_.mp3"
         },
         {
           "iast": "āsam",
           "devanagari": "आसम्",
-          "gloss": "我曾存在（√as 未完成时）"
+          "gloss": "我曾存在（√as 未完成时）",
+          "audio": "audio/words/w-aasam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4596,17 +4789,20 @@
         {
           "iast": "dehinaḥ",
           "devanagari": "देहिनः",
-          "gloss": "有身者之（属格单数）"
+          "gloss": "有身者之（属格单数）",
+          "audio": "audio/words/w-dehinah_.mp3"
         },
         {
           "iast": "dehāntaraprāptiḥ",
           "devanagari": "देहान्तरप्राप्तिः",
-          "gloss": "另得新身（三层复合）"
+          "gloss": "另得新身（三层复合）",
+          "audio": "audio/words/w-dehaantarapraaptih_.mp3"
         },
         {
           "iast": "dhīraḥ",
           "devanagari": "धीरः",
-          "gloss": "沉毅智者（主格单数）"
+          "gloss": "沉毅智者（主格单数）",
+          "audio": "audio/words/w-dhiirah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4637,17 +4833,20 @@
         {
           "iast": "mātrāsparśāḥ",
           "devanagari": "मात्रास्पर्शाः",
-          "gloss": "感官触缘（依主释）"
+          "gloss": "感官触缘（依主释）",
+          "audio": "audio/words/w-maatraasparshaah_.mp3"
         },
         {
           "iast": "anityāḥ",
           "devanagari": "अनित्याः",
-          "gloss": "无常者（主格复数）"
+          "gloss": "无常者（主格复数）",
+          "audio": "audio/words/w-anityaah_.mp3"
         },
         {
           "iast": "titikṣasva",
           "devanagari": "तितिक्षस्व",
-          "gloss": "忍耐吧！（命令式）"
+          "gloss": "忍耐吧！（命令式）",
+          "audio": "audio/words/w-titikssasva.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4678,17 +4877,20 @@
         {
           "iast": "puruṣarṣabha",
           "devanagari": "पुरुषर्षभ",
-          "gloss": "人中豪杰（呼格）"
+          "gloss": "人中豪杰（呼格）",
+          "audio": "audio/words/w-purussarssabha.mp3"
         },
         {
           "iast": "samaduḥkhasukham",
           "devanagari": "समदुःखसुखम्",
-          "gloss": "苦乐平等者（多财释）"
+          "gloss": "苦乐平等者（多财释）",
+          "audio": "audio/words/w-samaduh_khasukham.mp3"
         },
         {
           "iast": "amṛtatvāya",
           "devanagari": "अमृतत्वाय",
-          "gloss": "为不死之境（为格单数）"
+          "gloss": "为不死之境（为格单数）",
+          "audio": "audio/words/w-amr_tatvaaya.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4719,17 +4921,20 @@
         {
           "iast": "asataḥ",
           "devanagari": "असतः",
-          "gloss": "非实有者之（属格）"
+          "gloss": "非实有者之（属格）",
+          "audio": "audio/words/w-asatah_.mp3"
         },
         {
           "iast": "sataḥ",
           "devanagari": "सतः",
-          "gloss": "实有者之（属格）"
+          "gloss": "实有者之（属格）",
+          "audio": "audio/words/w-satah_.mp3"
         },
         {
           "iast": "tattvadarśibhiḥ",
           "devanagari": "तत्त्वदर्शिभिः",
-          "gloss": "由真如照见者（具格复数）"
+          "gloss": "由真如照见者（具格复数）",
+          "audio": "audio/words/w-tattvadarshibhih_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4760,17 +4965,20 @@
         {
           "iast": "avināśi",
           "devanagari": "अविनाशि",
-          "gloss": "不灭者（中性）"
+          "gloss": "不灭者（中性）",
+          "audio": "audio/words/w-avinaashi.mp3"
         },
         {
           "iast": "tatam",
           "devanagari": "ततम्",
-          "gloss": "周遍（过去分词）"
+          "gloss": "周遍（过去分词）",
+          "audio": "audio/words/w-tatam.mp3"
         },
         {
           "iast": "kartum",
           "devanagari": "कर्तुम्",
-          "gloss": "去作（√kṛ 不定式）"
+          "gloss": "去作（√kṛ 不定式）",
+          "audio": "audio/words/w-kartum.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4801,17 +5009,20 @@
         {
           "iast": "antavantaḥ",
           "devanagari": "अन्तवन्तः",
-          "gloss": "有尽期者（主格复数）"
+          "gloss": "有尽期者（主格复数）",
+          "audio": "audio/words/w-antavantah_.mp3"
         },
         {
           "iast": "śarīriṇaḥ",
           "devanagari": "शरीरिणः",
-          "gloss": "有身者之（属格）"
+          "gloss": "有身者之（属格）",
+          "audio": "audio/words/w-shariirin_ah_.mp3"
         },
         {
           "iast": "yudhyasva",
           "devanagari": "युध्यस्व",
-          "gloss": "战斗吧！（命令式）"
+          "gloss": "战斗吧！（命令式）",
+          "audio": "audio/words/w-yudhyasva.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4850,17 +5061,20 @@
         {
           "iast": "janādhipāḥ",
           "devanagari": "जनाधिपाः",
-          "gloss": "诸王/万民之主（依主释）"
+          "gloss": "诸王/万民之主（依主释）",
+          "audio": "audio/words/w-janaadhipaah_.mp3"
         },
         {
           "iast": "samaduḥkhasukham",
           "devanagari": "समदुःखसुखम्",
-          "gloss": "苦乐平等者（多财释）"
+          "gloss": "苦乐平等者（多财释）",
+          "audio": "audio/words/w-samaduh_khasukham.mp3"
         },
         {
           "iast": "mātrāsparśāḥ",
           "devanagari": "मात्रास्पर्शाः",
-          "gloss": "感官触缘（依主释）"
+          "gloss": "感官触缘（依主释）",
+          "audio": "audio/words/w-maatraasparshaah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4891,17 +5105,20 @@
         {
           "iast": "hantāram",
           "devanagari": "हन्तारम्",
-          "gloss": "杀者（宾格单数）"
+          "gloss": "杀者（宾格单数）",
+          "audio": "audio/words/w-hantaaram.mp3"
         },
         {
           "iast": "hanyate",
           "devanagari": "हन्यते",
-          "gloss": "被杀（√han 被动 3sg.）"
+          "gloss": "被杀（√han 被动 3sg.）",
+          "audio": "audio/words/w-hanyate.mp3"
         },
         {
           "iast": "vijānītaḥ",
           "devanagari": "विजानीतः",
-          "gloss": "二人知晓（双数）"
+          "gloss": "二人知晓（双数）",
+          "audio": "audio/words/w-vijaaniitah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4932,17 +5149,20 @@
         {
           "iast": "jāyate",
           "devanagari": "जायते",
-          "gloss": "出生（√jan 3sg.）"
+          "gloss": "出生（√jan 3sg.）",
+          "audio": "audio/words/w-jaayate.mp3"
         },
         {
           "iast": "śāśvataḥ",
           "devanagari": "शाश्वतः",
-          "gloss": "永恒者（主格单数）"
+          "gloss": "永恒者（主格单数）",
+          "audio": "audio/words/w-shaashvatah_.mp3"
         },
         {
           "iast": "purāṇaḥ",
           "devanagari": "पुराणः",
-          "gloss": "太古常存者（主格单数）"
+          "gloss": "太古常存者（主格单数）",
+          "audio": "audio/words/w-puraan_ah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -4973,17 +5193,20 @@
         {
           "iast": "avyayam",
           "devanagari": "अव्ययम्",
-          "gloss": "不坏者（宾格单数）"
+          "gloss": "不坏者（宾格单数）",
+          "audio": "audio/words/w-avyayam.mp3"
         },
         {
           "iast": "ghātayati",
           "devanagari": "घातयति",
-          "gloss": "使人杀（使役 3sg.）"
+          "gloss": "使人杀（使役 3sg.）",
+          "audio": "audio/words/w-ghaatayati.mp3"
         },
         {
           "iast": "jāyate",
           "devanagari": "जायते",
-          "gloss": "出生（√jan 3sg.）"
+          "gloss": "出生（√jan 3sg.）",
+          "audio": "audio/words/w-jaayate.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5014,17 +5237,20 @@
         {
           "iast": "vāsāṃsi",
           "devanagari": "वासांसि",
-          "gloss": "衣裳（复数中性）"
+          "gloss": "衣裳（复数中性）",
+          "audio": "audio/words/w-vaasaam_si.mp3"
         },
         {
           "iast": "jīrṇāni",
           "devanagari": "जीर्णानि",
-          "gloss": "破旧的（复数中性）"
+          "gloss": "破旧的（复数中性）",
+          "audio": "audio/words/w-jiirn_aani.mp3"
         },
         {
           "iast": "navāni",
           "devanagari": "नवानि",
-          "gloss": "崭新的（复数中性）"
+          "gloss": "崭新的（复数中性）",
+          "audio": "audio/words/w-navaani.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5055,17 +5281,20 @@
         {
           "iast": "vāsāṃsi",
           "devanagari": "वासांसि",
-          "gloss": "衣裳（复数中性）"
+          "gloss": "衣裳（复数中性）",
+          "audio": "audio/words/w-vaasaam_si.mp3"
         },
         {
           "iast": "jīrṇāni",
           "devanagari": "जीर्णानि",
-          "gloss": "破旧的（复数中性）"
+          "gloss": "破旧的（复数中性）",
+          "audio": "audio/words/w-jiirn_aani.mp3"
         },
         {
           "iast": "navāni",
           "devanagari": "नवानि",
-          "gloss": "崭新的（复数中性）"
+          "gloss": "崭新的（复数中性）",
+          "audio": "audio/words/w-navaani.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5096,17 +5325,20 @@
         {
           "iast": "śāśvataḥ",
           "devanagari": "शाश्वतः",
-          "gloss": "永恒者（主格单数）"
+          "gloss": "永恒者（主格单数）",
+          "audio": "audio/words/w-shaashvatah_.mp3"
         },
         {
           "iast": "purāṇaḥ",
           "devanagari": "पुराणः",
-          "gloss": "太古常存者（主格单数）"
+          "gloss": "太古常存者（主格单数）",
+          "audio": "audio/words/w-puraan_ah_.mp3"
         },
         {
           "iast": "hanyate",
           "devanagari": "हन्यते",
-          "gloss": "被杀（√han 被动 3sg.）"
+          "gloss": "被杀（√han 被动 3sg.）",
+          "audio": "audio/words/w-hanyate.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5137,17 +5369,20 @@
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "phaleṣu",
           "devanagari": "फलेषु",
-          "gloss": "于果报中（处格复数）"
+          "gloss": "于果报中（处格复数）",
+          "audio": "audio/words/w-phalessu.mp3"
         },
         {
           "iast": "akarmaṇi",
           "devanagari": "अकर्मणि",
-          "gloss": "于不作为中（处格单数）"
+          "gloss": "于不作为中（处格单数）",
+          "audio": "audio/words/w-akarman_i.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5178,17 +5413,20 @@
         {
           "iast": "jāyate",
           "devanagari": "जायते",
-          "gloss": "出生（√jan 3sg.）"
+          "gloss": "出生（√jan 3sg.）",
+          "audio": "audio/words/w-jaayate.mp3"
         },
         {
           "iast": "śāśvataḥ",
           "devanagari": "शाश्वतः",
-          "gloss": "永恒者（主格单数）"
+          "gloss": "永恒者（主格单数）",
+          "audio": "audio/words/w-shaashvatah_.mp3"
         },
         {
           "iast": "purāṇaḥ",
           "devanagari": "पुराणः",
-          "gloss": "太古常存者（主格单数）"
+          "gloss": "太古常存者（主格单数）",
+          "audio": "audio/words/w-puraan_ah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5221,17 +5459,20 @@
         {
           "iast": "avyayam",
           "devanagari": "अव्ययम्",
-          "gloss": "不坏者（宾格单数）"
+          "gloss": "不坏者（宾格单数）",
+          "audio": "audio/words/w-avyayam.mp3"
         },
         {
           "iast": "ghātayati",
           "devanagari": "घातयति",
-          "gloss": "使人杀（使役 3sg.）"
+          "gloss": "使人杀（使役 3sg.）",
+          "audio": "audio/words/w-ghaatayati.mp3"
         },
         {
           "iast": "saṅgaḥ",
           "devanagari": "सङ्गः",
-          "gloss": "执着（主格单数）"
+          "gloss": "执着（主格单数）",
+          "audio": "audio/words/w-sanggah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5265,17 +5506,20 @@
         {
           "iast": "vāsāṃsi",
           "devanagari": "वासांसि",
-          "gloss": "衣裳（复数中性）"
+          "gloss": "衣裳（复数中性）",
+          "audio": "audio/words/w-vaasaam_si.mp3"
         },
         {
           "iast": "jīrṇāni",
           "devanagari": "जीर्णानि",
-          "gloss": "破旧的（复数中性）"
+          "gloss": "破旧的（复数中性）",
+          "audio": "audio/words/w-jiirn_aani.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5309,17 +5553,20 @@
         {
           "iast": "saṅgaḥ",
           "devanagari": "सङ्गः",
-          "gloss": "执着（主格单数）"
+          "gloss": "执着（主格单数）",
+          "audio": "audio/words/w-sanggah_.mp3"
         },
         {
           "iast": "astu",
           "devanagari": "अस्तु",
-          "gloss": "愿有、存在（√as 命令式 3sg.）"
+          "gloss": "愿有、存在（√as 命令式 3sg.）",
+          "audio": "audio/words/w-astu.mp3"
         },
         {
           "iast": "evādhikāraḥ",
           "devanagari": "एवाधिकारः",
-          "gloss": "唯独权责（eva + adhikāraḥ）"
+          "gloss": "唯独权责（eva + adhikāraḥ）",
+          "audio": "audio/words/w-evaadhikaarah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5353,17 +5600,20 @@
         {
           "iast": "pāṇḍavāś",
           "devanagari": "पाण्डवाश्",
-          "gloss": "般度诸子（c 前腭化形）"
+          "gloss": "般度诸子（c 前腭化形）",
+          "audio": "audio/words/w-paan_d_avaash.mp3"
         },
         {
           "iast": "caiva",
           "devanagari": "चैव",
-          "gloss": "亦正（ca + eva）"
+          "gloss": "亦正（ca + eva）",
+          "audio": "audio/words/w-caiva.mp3"
         },
         {
           "iast": "pāṇḍavāḥ",
           "devanagari": "पाण्डवाः",
-          "gloss": "般度诸子（主格复数）"
+          "gloss": "般度诸子（主格复数）",
+          "audio": "audio/words/w-paan_d_avaah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5397,17 +5647,20 @@
         {
           "iast": "caiva",
           "devanagari": "चैव",
-          "gloss": "亦正（ca + eva）"
+          "gloss": "亦正（ca + eva）",
+          "audio": "audio/words/w-caiva.mp3"
         },
         {
           "iast": "ca",
           "devanagari": "च",
-          "gloss": "与、及（不变词）"
+          "gloss": "与、及（不变词）",
+          "audio": "audio/words/w-ca.mp3"
         },
         {
           "iast": "eva",
           "devanagari": "एव",
-          "gloss": "正、唯独（不变词）"
+          "gloss": "正、唯独（不变词）",
+          "audio": "audio/words/w-eva.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5441,17 +5694,20 @@
         {
           "iast": "evādhikāraḥ",
           "devanagari": "एवाधिकारः",
-          "gloss": "唯独权责（eva + adhikāraḥ）"
+          "gloss": "唯独权责（eva + adhikāraḥ）",
+          "audio": "audio/words/w-evaadhikaarah_.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "eva",
           "devanagari": "एव",
-          "gloss": "正、唯独（不变词）"
+          "gloss": "正、唯独（不变词）",
+          "audio": "audio/words/w-eva.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5485,17 +5741,20 @@
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "astu",
           "devanagari": "अस्तु",
-          "gloss": "愿有、存在（√as 命令式 3sg.）"
+          "gloss": "愿有、存在（√as 命令式 3sg.）",
+          "audio": "audio/words/w-astu.mp3"
         },
         {
           "iast": "akarmaṇi",
           "devanagari": "अकर्मणि",
-          "gloss": "于不作为中（处格单数）"
+          "gloss": "于不作为中（处格单数）",
+          "audio": "audio/words/w-akarman_i.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5529,17 +5788,20 @@
         {
           "iast": "saṅgaḥ",
           "devanagari": "सङ्गः",
-          "gloss": "执着（主格单数）"
+          "gloss": "执着（主格单数）",
+          "audio": "audio/words/w-sanggah_.mp3"
         },
         {
           "iast": "astu",
           "devanagari": "अस्तु",
-          "gloss": "愿有、存在（√as 命令式 3sg.）"
+          "gloss": "愿有、存在（√as 命令式 3sg.）",
+          "audio": "audio/words/w-astu.mp3"
         },
         {
           "iast": "bhūḥ",
           "devanagari": "भूः",
-          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）"
+          "gloss": "成为（√bhū 指令式 2sg.；2.47 作 bhūr）",
+          "audio": "audio/words/w-bhuuh_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5573,17 +5835,20 @@
         {
           "iast": "devaḥ",
           "devanagari": "देवः",
-          "gloss": "天神（主格单数 -aḥ）"
+          "gloss": "天神（主格单数 -aḥ）",
+          "audio": "audio/words/w-devah_.mp3"
         },
         {
           "iast": "devam",
           "devanagari": "देवम्",
-          "gloss": "天神（宾格单数 -am）"
+          "gloss": "天神（宾格单数 -am）",
+          "audio": "audio/words/w-devam.mp3"
         },
         {
           "iast": "devena",
           "devanagari": "देवेन",
-          "gloss": "由天神（具格单数 -ena）"
+          "gloss": "由天神（具格单数 -ena）",
+          "audio": "audio/words/w-devena.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5617,17 +5882,20 @@
         {
           "iast": "phalam",
           "devanagari": "फलम्",
-          "gloss": "果实（中性主/宾格 -am）"
+          "gloss": "果实（中性主/宾格 -am）",
+          "audio": "audio/words/w-phalam.mp3"
         },
         {
           "iast": "kṣetra",
           "devanagari": "क्षेत्र",
-          "gloss": "田野、场域（中性 a 结尾）"
+          "gloss": "田野、场域（中性 a 结尾）",
+          "audio": "audio/words/w-kssetra.mp3"
         },
         {
           "iast": "jñānam",
           "devanagari": "ज्ञानम्",
-          "gloss": "智慧（中性主/宾格 -am）"
+          "gloss": "智慧（中性主/宾格 -am）",
+          "audio": "audio/words/w-jnyaanam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5661,17 +5929,20 @@
         {
           "iast": "samavetāḥ",
           "devanagari": "समवेताः",
-          "gloss": "已云集者（主格复数）"
+          "gloss": "已云集者（主格复数）",
+          "audio": "audio/words/w-samavetaah_.mp3"
         },
         {
           "iast": "viṣīdantam",
           "devanagari": "विषीदन्तम्",
-          "gloss": "沮丧者（宾格现在分词）"
+          "gloss": "沮丧者（宾格现在分词）",
+          "audio": "audio/words/w-vissiidantam.mp3"
         },
         {
           "iast": "āviṣṭam",
           "devanagari": "आविष्टम्",
-          "gloss": "被笼罩者（宾格过去分词）"
+          "gloss": "被笼罩者（宾格过去分词）",
+          "audio": "audio/words/w-aavisst_am.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5704,17 +5975,20 @@
         {
           "iast": "pāṇḍavāś",
           "devanagari": "पाण्डवाश्",
-          "gloss": "般度诸子（c 前腭化形）"
+          "gloss": "般度诸子（c 前腭化形）",
+          "audio": "audio/words/w-paan_d_avaash.mp3"
         },
         {
           "iast": "caiva",
           "devanagari": "चैव",
-          "gloss": "亦正（ca + eva）"
+          "gloss": "亦正（ca + eva）",
+          "audio": "audio/words/w-caiva.mp3"
         },
         {
           "iast": "evādhikāraḥ",
           "devanagari": "एवाधिकारः",
-          "gloss": "唯独权责（eva + adhikāraḥ）"
+          "gloss": "唯独权责（eva + adhikāraḥ）",
+          "audio": "audio/words/w-evaadhikaarah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5745,17 +6019,20 @@
         {
           "iast": "dharmakṣetre",
           "devanagari": "धर्मक्षेत्रे",
-          "gloss": "在法之原野中（处格 -e）"
+          "gloss": "在法之原野中（处格 -e）",
+          "audio": "audio/words/w-dharmakssetre.mp3"
         },
         {
           "iast": "kurukṣetre",
           "devanagari": "कुरुक्षेत्रे",
-          "gloss": "在俱卢之野中（处格单数）"
+          "gloss": "在俱卢之野中（处格单数）",
+          "audio": "audio/words/w-kurukssetre.mp3"
         },
         {
           "iast": "samavetāḥ",
           "devanagari": "समवेताः",
-          "gloss": "已云集者（主格复数）"
+          "gloss": "已云集者（主格复数）",
+          "audio": "audio/words/w-samavetaah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5786,17 +6063,20 @@
         {
           "iast": "dṛṣṭvā",
           "devanagari": "दृष्ट्वा",
-          "gloss": "见已（√dṛś 绝对分词）"
+          "gloss": "见已（√dṛś 绝对分词）",
+          "audio": "audio/words/w-dr_sst_vaa.mp3"
         },
         {
           "iast": "dharma",
           "devanagari": "धर्म",
-          "gloss": "法、正道、本分（阳性 a 结尾）"
+          "gloss": "法、正道、本分（阳性 a 结尾）",
+          "audio": "audio/words/w-dharma.mp3"
         },
         {
           "iast": "karoti",
           "devanagari": "करोति",
-          "gloss": "作、行（√kṛ 3sg.）"
+          "gloss": "作、行（√kṛ 3sg.）",
+          "audio": "audio/words/w-karoti.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5827,17 +6107,20 @@
         {
           "iast": "tyaktvā",
           "devanagari": "त्यक्त्वा",
-          "gloss": "舍弃已（√tyaj 绝对分词）"
+          "gloss": "舍弃已（√tyaj 绝对分词）",
+          "audio": "audio/words/w-tyaktvaa.mp3"
         },
         {
           "iast": "uttiṣṭha",
           "devanagari": "उत्तिष्ठ",
-          "gloss": "站起来！（ud-√sthā 命令式）"
+          "gloss": "站起来！（ud-√sthā 命令式）",
+          "audio": "audio/words/w-uttisst_ha.mp3"
         },
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5868,17 +6151,20 @@
         {
           "iast": "aśocyān",
           "devanagari": "अशोच्यान्",
-          "gloss": "不当哀伤者（宾格复数）"
+          "gloss": "不当哀伤者（宾格复数）",
+          "audio": "audio/words/w-ashocyaan.mp3"
         },
         {
           "iast": "paṇḍitāḥ",
           "devanagari": "पण्डिताः",
-          "gloss": "智者们（主格复数）"
+          "gloss": "智者们（主格复数）",
+          "audio": "audio/words/w-pan_d_itaah_.mp3"
         },
         {
           "iast": "dhīraḥ",
           "devanagari": "धीरः",
-          "gloss": "沉毅智者（主格单数）"
+          "gloss": "沉毅智者（主格单数）",
+          "audio": "audio/words/w-dhiirah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5909,17 +6195,20 @@
         {
           "iast": "jāyate",
           "devanagari": "जायते",
-          "gloss": "出生（√jan 3sg.）"
+          "gloss": "出生（√jan 3sg.）",
+          "audio": "audio/words/w-jaayate.mp3"
         },
         {
           "iast": "śāśvataḥ",
           "devanagari": "शाश्वतः",
-          "gloss": "永恒者（主格单数）"
+          "gloss": "永恒者（主格单数）",
+          "audio": "audio/words/w-shaashvatah_.mp3"
         },
         {
           "iast": "purāṇaḥ",
           "devanagari": "पुराणः",
-          "gloss": "太古常存者（主格单数）"
+          "gloss": "太古常存者（主格单数）",
+          "audio": "audio/words/w-puraan_ah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5950,17 +6239,20 @@
         {
           "iast": "vāsāṃsi",
           "devanagari": "वासांसि",
-          "gloss": "衣裳（复数中性）"
+          "gloss": "衣裳（复数中性）",
+          "audio": "audio/words/w-vaasaam_si.mp3"
         },
         {
           "iast": "jīrṇāni",
           "devanagari": "जीर्णानि",
-          "gloss": "破旧的（复数中性）"
+          "gloss": "破旧的（复数中性）",
+          "audio": "audio/words/w-jiirn_aani.mp3"
         },
         {
           "iast": "navāni",
           "devanagari": "नवानि",
-          "gloss": "崭新的（复数中性）"
+          "gloss": "崭新的（复数中性）",
+          "audio": "audio/words/w-navaani.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -5991,17 +6283,20 @@
         {
           "iast": "chindanti",
           "devanagari": "छिन्दन्ति",
-          "gloss": "斩裂（√chid 3pl.）"
+          "gloss": "斩裂（√chid 3pl.）",
+          "audio": "audio/words/w-chindanti.mp3"
         },
         {
           "iast": "pāvakaḥ",
           "devanagari": "पावकः",
-          "gloss": "烈火（主格单数）"
+          "gloss": "烈火（主格单数）",
+          "audio": "audio/words/w-paavakah_.mp3"
         },
         {
           "iast": "mārutaḥ",
           "devanagari": "मारुतः",
-          "gloss": "疾风（主格单数）"
+          "gloss": "疾风（主格单数）",
+          "audio": "audio/words/w-maarutah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6032,17 +6327,20 @@
         {
           "iast": "acchedyaḥ",
           "devanagari": "अच्छेद्यः",
-          "gloss": "不可斩者（主格）"
+          "gloss": "不可斩者（主格）",
+          "audio": "audio/words/w-acchedyah_.mp3"
         },
         {
           "iast": "sthāṇuḥ",
           "devanagari": "स्थाणुः",
-          "gloss": "岿然之柱（主格）"
+          "gloss": "岿然之柱（主格）",
+          "audio": "audio/words/w-sthaan_uh_.mp3"
         },
         {
           "iast": "sanātanaḥ",
           "devanagari": "सनातनः",
-          "gloss": "远古永存者（主格）"
+          "gloss": "远古永存者（主格）",
+          "audio": "audio/words/w-sanaatanah_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6073,17 +6371,20 @@
         {
           "iast": "jātasya",
           "devanagari": "जातस्य",
-          "gloss": "已生者之（属格）"
+          "gloss": "已生者之（属格）",
+          "audio": "audio/words/w-jaatasya.mp3"
         },
         {
           "iast": "dhruvaḥ",
           "devanagari": "ध्रुवः",
-          "gloss": "必然的（主格）"
+          "gloss": "必然的（主格）",
+          "audio": "audio/words/w-dhruvah_.mp3"
         },
         {
           "iast": "aparihārye",
           "devanagari": "अपरिहार्ये",
-          "gloss": "无可避免者中（处格）"
+          "gloss": "无可避免者中（处格）",
+          "audio": "audio/words/w-aparihaarye.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6116,17 +6417,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "karmāṇi",
           "devanagari": "कर्माणि",
-          "gloss": "诸行为（复数中性）"
+          "gloss": "诸行为（复数中性）",
+          "audio": "audio/words/w-karmaan_i.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6159,17 +6463,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "kuru",
           "devanagari": "कुरु",
-          "gloss": "去做！（√kṛ 命令式 2sg.）"
+          "gloss": "去做！（√kṛ 命令式 2sg.）",
+          "audio": "audio/words/w-kuru.mp3"
         },
         {
           "iast": "dhanañjaya",
           "devanagari": "धनञ्जय",
-          "gloss": "胜财者/阿周那（呼格）"
+          "gloss": "胜财者/阿周那（呼格）",
+          "audio": "audio/words/w-dhananyjaya.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6202,17 +6509,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "karmāṇi",
           "devanagari": "कर्माणि",
-          "gloss": "诸行为（复数中性）"
+          "gloss": "诸行为（复数中性）",
+          "audio": "audio/words/w-karmaan_i.mp3"
         },
         {
           "iast": "siddhyasiddhyoḥ",
           "devanagari": "सिद्ध्यसिद्ध्योः",
-          "gloss": "于成败二者中（处格双数）"
+          "gloss": "于成败二者中（处格双数）",
+          "audio": "audio/words/w-siddhyasiddhyoh_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6245,17 +6555,20 @@
         {
           "iast": "siddhyasiddhyoḥ",
           "devanagari": "सिद्ध्यसिद्ध्योः",
-          "gloss": "于成败二者中（处格双数）"
+          "gloss": "于成败二者中（处格双数）",
+          "audio": "audio/words/w-siddhyasiddhyoh_.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "ucyate",
           "devanagari": "उच्यते",
-          "gloss": "被称为（√vac 被动 3sg.）"
+          "gloss": "被称为（√vac 被动 3sg.）",
+          "audio": "audio/words/w-ucyate.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6288,17 +6601,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "siddhyasiddhyoḥ",
           "devanagari": "सिद्ध्यसिद्ध्योः",
-          "gloss": "于成败二者中（处格双数）"
+          "gloss": "于成败二者中（处格双数）",
+          "audio": "audio/words/w-siddhyasiddhyoh_.mp3"
         },
         {
           "iast": "karmaphalahetuḥ",
           "devanagari": "कर्मफलहेतुः",
-          "gloss": "行为之果的动因（三层复合）"
+          "gloss": "行为之果的动因（三层复合）",
+          "audio": "audio/words/w-karmaphalahetuh_.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6331,17 +6647,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "karmāṇi",
           "devanagari": "कर्माणि",
-          "gloss": "诸行为（复数中性）"
+          "gloss": "诸行为（复数中性）",
+          "audio": "audio/words/w-karmaan_i.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6374,17 +6693,20 @@
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "tyaktvā",
           "devanagari": "त्यक्त्वा",
-          "gloss": "舍弃已（√tyaj 绝对分词）"
+          "gloss": "舍弃已（√tyaj 绝对分词）",
+          "audio": "audio/words/w-tyaktvaa.mp3"
         },
         {
           "iast": "bhūtvā",
           "devanagari": "भूत्वा",
-          "gloss": "成为之后（√bhū 绝对分词）"
+          "gloss": "成为之后（√bhū 绝对分词）",
+          "audio": "audio/words/w-bhuutvaa.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6417,17 +6739,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "ucyate",
           "devanagari": "उच्यते",
-          "gloss": "被称为（√vac 被动 3sg.）"
+          "gloss": "被称为（√vac 被动 3sg.）",
+          "audio": "audio/words/w-ucyate.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6460,17 +6785,20 @@
         {
           "iast": "adhikāraḥ",
           "devanagari": "अधिकारः",
-          "gloss": "权责、本分（主格单数）"
+          "gloss": "权责、本分（主格单数）",
+          "audio": "audio/words/w-adhikaarah_.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "bhūtvā",
           "devanagari": "भूत्वा",
-          "gloss": "成为之后（√bhū 绝对分词）"
+          "gloss": "成为之后（√bhū 绝对分词）",
+          "audio": "audio/words/w-bhuutvaa.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6503,17 +6831,20 @@
         {
           "iast": "dharma",
           "devanagari": "धर्म",
-          "gloss": "法、正道、本分（阳性 a 结尾）"
+          "gloss": "法、正道、本分（阳性 a 结尾）",
+          "audio": "audio/words/w-dharma.mp3"
         },
         {
           "iast": "karmaṇi",
           "devanagari": "कर्मणि",
-          "gloss": "于行为中（处格单数中性）"
+          "gloss": "于行为中（处格单数中性）",
+          "audio": "audio/words/w-karman_i.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6546,17 +6877,20 @@
         {
           "iast": "yogasthaḥ",
           "devanagari": "योगस्थः",
-          "gloss": "安住于瑜伽者（主格）"
+          "gloss": "安住于瑜伽者（主格）",
+          "audio": "audio/words/w-yogasthah_.mp3"
         },
         {
           "iast": "samatvam",
           "devanagari": "समत्वम्",
-          "gloss": "平等心（中性主格）"
+          "gloss": "平等心（中性主格）",
+          "audio": "audio/words/w-samatvam.mp3"
         },
         {
           "iast": "kuru",
           "devanagari": "कुरु",
-          "gloss": "去做！（√kṛ 命令式 2sg.）"
+          "gloss": "去做！（√kṛ 命令式 2sg.）",
+          "audio": "audio/words/w-kuru.mp3"
         }
       ],
       "wordsSource": "pick",
@@ -6580,98 +6914,112 @@
         "dev": "अ",
         "matra": "—（自带）",
         "kind": "短元音",
-        "tip": "短「阿」，喉部放松；辅音默认自带"
+        "tip": "短「阿」，喉部放松；辅音默认自带",
+        "audio": "audio/letters/l-a.mp3"
       },
       {
         "iast": "ā",
         "dev": "आ",
         "matra": "ा",
         "kind": "长元音",
-        "tip": "长「阿」，时长为短音两倍"
+        "tip": "长「阿」，时长为短音两倍",
+        "audio": "audio/letters/l-aa.mp3"
       },
       {
         "iast": "i",
         "dev": "इ",
         "matra": "ि",
         "kind": "短元音",
-        "tip": "短「伊」，附标写在辅音左侧"
+        "tip": "短「伊」，附标写在辅音左侧",
+        "audio": "audio/letters/l-i.mp3"
       },
       {
         "iast": "ī",
         "dev": "ई",
         "matra": "ी",
         "kind": "长元音",
-        "tip": "长「伊」，附标写在辅音右侧"
+        "tip": "长「伊」，附标写在辅音右侧",
+        "audio": "audio/letters/l-ii.mp3"
       },
       {
         "iast": "u",
         "dev": "उ",
         "matra": "ु",
         "kind": "短元音",
-        "tip": "短「乌」，圆唇短促"
+        "tip": "短「乌」，圆唇短促",
+        "audio": "audio/letters/l-u.mp3"
       },
       {
         "iast": "ū",
         "dev": "ऊ",
         "matra": "ू",
         "kind": "长元音",
-        "tip": "长「乌」，圆唇拉长"
+        "tip": "长「乌」，圆唇拉长",
+        "audio": "audio/letters/l-uu.mp3"
       },
       {
         "iast": "ṛ",
         "dev": "ऋ",
         "matra": "ृ",
         "kind": "短元音",
-        "tip": "卷舌元音，近似短「日/ri」舌尖上卷"
+        "tip": "卷舌元音，近似短「日/ri」舌尖上卷",
+        "audio": "audio/letters/l-r_.mp3"
       },
       {
         "iast": "ṝ",
         "dev": "ॠ",
         "matra": "ॄ",
         "kind": "长元音",
-        "tip": "长卷舌元音（经典中罕见）"
+        "tip": "长卷舌元音（经典中罕见）",
+        "audio": "audio/letters/l-rr_.mp3"
       },
       {
         "iast": "ḷ",
         "dev": "ऌ",
         "matra": "ॢ",
         "kind": "短元音",
-        "tip": "边音元音，近似「lri」（仅见于 √kḷp 等词）"
+        "tip": "边音元音，近似「lri」（仅见于 √kḷp 等词）",
+        "audio": "audio/letters/l-l_.mp3"
       },
       {
         "iast": "e",
         "dev": "ए",
         "matra": "े",
         "kind": "复合长元音",
-        "tip": "长「诶」，永为长音（无短 e）"
+        "tip": "长「诶」，永为长音（无短 e）",
+        "audio": "audio/letters/l-e.mp3"
       },
       {
         "iast": "ai",
         "dev": "ऐ",
         "matra": "ै",
         "kind": "复合长元音",
-        "tip": "「艾」，长复合音（a+i）"
+        "tip": "「艾」，长复合音（a+i）",
+        "audio": "audio/letters/l-ai.mp3"
       },
       {
         "iast": "o",
         "dev": "ओ",
         "matra": "ो",
         "kind": "复合长元音",
-        "tip": "长「欧」，永为长音（无短 o）"
+        "tip": "长「欧」，永为长音（无短 o）",
+        "audio": "audio/letters/l-o.mp3"
       },
       {
         "iast": "au",
         "dev": "औ",
         "matra": "ौ",
         "kind": "复合长元音",
-        "tip": "「奥」，长复合音（a+u）"
+        "tip": "「奥」，长复合音（a+u）",
+        "audio": "audio/letters/l-au.mp3"
       },
       {
         "iast": "ḹ",
         "dev": "ॡ",
         "matra": "ॣ",
         "kind": "补表长元音",
-        "tip": "传统 48+ 体系对称补位（实战极少出现）"
+        "tip": "传统 48+ 体系对称补位（实战极少出现）",
+        "audio": "audio/letters/l-ll_.mp3"
       }
     ],
     "stopGroups": [
@@ -6683,31 +7031,36 @@
             "iast": "k",
             "dev": "क",
             "role": "清",
-            "tip": "不送气「歌」"
+            "tip": "不送气「歌」",
+            "audio": "audio/letters/l-k.mp3"
           },
           {
             "iast": "kh",
             "dev": "ख",
             "role": "清送气",
-            "tip": "送气「科」"
+            "tip": "送气「科」",
+            "audio": "audio/letters/l-kh.mp3"
           },
           {
             "iast": "g",
             "dev": "ग",
             "role": "浊",
-            "tip": "声带震动 g"
+            "tip": "声带震动 g",
+            "audio": "audio/letters/l-g.mp3"
           },
           {
             "iast": "gh",
             "dev": "घ",
             "role": "浊送气",
-            "tip": "浊 g 带强呼气"
+            "tip": "浊 g 带强呼气",
+            "audio": "audio/letters/l-gh.mp3"
           },
           {
             "iast": "ṅ",
             "dev": "ङ",
             "role": "鼻音",
-            "tip": "英语 sing 的 ng"
+            "tip": "英语 sing 的 ng",
+            "audio": "audio/letters/l-ng.mp3"
           }
         ]
       },
@@ -6719,31 +7072,36 @@
             "iast": "c",
             "dev": "च",
             "role": "清",
-            "tip": "不送气「鸡/基」偏轻"
+            "tip": "不送气「鸡/基」偏轻",
+            "audio": "audio/letters/l-c.mp3"
           },
           {
             "iast": "ch",
             "dev": "छ",
             "role": "清送气",
-            "tip": "送气「七」偏轻"
+            "tip": "送气「七」偏轻",
+            "audio": "audio/letters/l-ch.mp3"
           },
           {
             "iast": "j",
             "dev": "ज",
             "role": "浊",
-            "tip": "浊音「j」"
+            "tip": "浊音「j」",
+            "audio": "audio/letters/l-j.mp3"
           },
           {
             "iast": "jh",
             "dev": "झ",
             "role": "浊送气",
-            "tip": "浊 j 带呼气"
+            "tip": "浊 j 带呼气",
+            "audio": "audio/letters/l-jh.mp3"
           },
           {
             "iast": "ñ",
             "dev": "ञ",
             "role": "鼻音",
-            "tip": "西语 ñ / 近似「尼」鼻化"
+            "tip": "西语 ñ / 近似「尼」鼻化",
+            "audio": "audio/letters/l-ny.mp3"
           }
         ]
       },
@@ -6755,31 +7113,36 @@
             "iast": "ṭ",
             "dev": "ट",
             "role": "清",
-            "tip": "卷舌不送气 t"
+            "tip": "卷舌不送气 t",
+            "audio": "audio/letters/l-t_.mp3"
           },
           {
             "iast": "ṭh",
             "dev": "ठ",
             "role": "清送气",
-            "tip": "卷舌送气 t"
+            "tip": "卷舌送气 t",
+            "audio": "audio/letters/l-t_h.mp3"
           },
           {
             "iast": "ḍ",
             "dev": "ड",
             "role": "浊",
-            "tip": "卷舌浊 d"
+            "tip": "卷舌浊 d",
+            "audio": "audio/letters/l-d_.mp3"
           },
           {
             "iast": "ḍh",
             "dev": "ढ",
             "role": "浊送气",
-            "tip": "卷舌浊送气 d"
+            "tip": "卷舌浊送气 d",
+            "audio": "audio/letters/l-d_h.mp3"
           },
           {
             "iast": "ṇ",
             "dev": "ण",
             "role": "鼻音",
-            "tip": "卷舌鼻音 n（舌尖顶上腭）"
+            "tip": "卷舌鼻音 n（舌尖顶上腭）",
+            "audio": "audio/letters/l-n_.mp3"
           }
         ]
       },
@@ -6791,31 +7154,36 @@
             "iast": "t",
             "dev": "त",
             "role": "清",
-            "tip": "不送气「得」"
+            "tip": "不送气「得」",
+            "audio": "audio/letters/l-t.mp3"
           },
           {
             "iast": "th",
             "dev": "थ",
             "role": "清送气",
-            "tip": "送气「特」（非英语 th）"
+            "tip": "送气「特」（非英语 th）",
+            "audio": "audio/letters/l-th.mp3"
           },
           {
             "iast": "d",
             "dev": "द",
             "role": "浊",
-            "tip": "浊音 d"
+            "tip": "浊音 d",
+            "audio": "audio/letters/l-d.mp3"
           },
           {
             "iast": "dh",
             "dev": "ध",
             "role": "浊送气",
-            "tip": "浊 d 带强呼气（如 dharma）"
+            "tip": "浊 d 带强呼气（如 dharma）",
+            "audio": "audio/letters/l-dh.mp3"
           },
           {
             "iast": "n",
             "dev": "न",
             "role": "鼻音",
-            "tip": "普通齿鼻音「呢」"
+            "tip": "普通齿鼻音「呢」",
+            "audio": "audio/letters/l-n.mp3"
           }
         ]
       },
@@ -6827,31 +7195,36 @@
             "iast": "p",
             "dev": "प",
             "role": "清",
-            "tip": "不送气「波」"
+            "tip": "不送气「波」",
+            "audio": "audio/letters/l-p.mp3"
           },
           {
             "iast": "ph",
             "dev": "फ",
             "role": "清送气",
-            "tip": "双唇爆破送气「泼」，绝非 f"
+            "tip": "双唇爆破送气「泼」，绝非 f",
+            "audio": "audio/letters/l-ph.mp3"
           },
           {
             "iast": "b",
             "dev": "ब",
             "role": "浊",
-            "tip": "浊音 b"
+            "tip": "浊音 b",
+            "audio": "audio/letters/l-b.mp3"
           },
           {
             "iast": "bh",
             "dev": "भ",
             "role": "浊送气",
-            "tip": "浊 b 带强呼气（如 bhakti）"
+            "tip": "浊 b 带强呼气（如 bhakti）",
+            "audio": "audio/letters/l-bh.mp3"
           },
           {
             "iast": "m",
             "dev": "म",
             "role": "鼻音",
-            "tip": "双唇鼻音「摸」"
+            "tip": "双唇鼻音「摸」",
+            "audio": "audio/letters/l-m.mp3"
           }
         ]
       }
@@ -6861,25 +7234,29 @@
         "iast": "y",
         "dev": "य",
         "role": "腭半元音",
-        "tip": "同「伊」滑音，如 yoga"
+        "tip": "同「伊」滑音，如 yoga",
+        "audio": "audio/letters/l-y.mp3"
       },
       {
         "iast": "r",
         "dev": "र",
         "role": "卷舌半元音",
-        "tip": "舌尖轻颤一下 r"
+        "tip": "舌尖轻颤一下 r",
+        "audio": "audio/letters/l-r.mp3"
       },
       {
         "iast": "l",
         "dev": "ल",
         "role": "齿边音",
-        "tip": "普通 l，如 loka"
+        "tip": "普通 l，如 loka",
+        "audio": "audio/letters/l-l.mp3"
       },
       {
         "iast": "v",
         "dev": "व",
         "role": "唇齿半元音",
-        "tip": "介于 w 与轻 v 之间，如 deva"
+        "tip": "介于 w 与轻 v 之间，如 deva",
+        "audio": "audio/letters/l-v.mp3"
       }
     ],
     "sibilants": [
@@ -6887,25 +7264,29 @@
         "iast": "ś",
         "dev": "श",
         "role": "腭咝音",
-        "tip": "舌面贴硬腭「希」，如 śoka"
+        "tip": "舌面贴硬腭「希」，如 śoka",
+        "audio": "audio/letters/l-sh.mp3"
       },
       {
         "iast": "ṣ",
         "dev": "ष",
         "role": "卷舌咝音",
-        "tip": "舌尖上卷「师」，如 kṣetra"
+        "tip": "舌尖上卷「师」，如 kṣetra",
+        "audio": "audio/letters/l-ss.mp3"
       },
       {
         "iast": "s",
         "dev": "स",
         "role": "齿咝音",
-        "tip": "舌尖抵齿「丝」，如 sañjaya"
+        "tip": "舌尖抵齿「丝」，如 sañjaya",
+        "audio": "audio/letters/l-s.mp3"
       },
       {
         "iast": "h",
         "dev": "ह",
         "role": "浊喉擦音",
-        "tip": "轻吐带声呼气 h"
+        "tip": "轻吐带声呼气 h",
+        "audio": "audio/letters/l-h.mp3"
       }
     ],
     "marks": [
@@ -6913,31 +7294,36 @@
         "iast": "ṃ",
         "dev": "ं",
         "role": "anusvāra（随韵）",
-        "tip": "鼻音共鸣点，按后接辅音部位轻带鼻音"
+        "tip": "鼻音共鸣点，按后接辅音部位轻带鼻音",
+        "audio": "audio/letters/mark-m.mp3"
       },
       {
         "iast": "ḥ",
         "dev": "ः",
         "role": "visarga（止声）",
-        "tip": "元音后轻吐一口气息并略回响前一元音"
+        "tip": "元音后轻吐一口气息并略回响前一元音",
+        "audio": "audio/letters/mark-h.mp3"
       },
       {
         "iast": "'",
         "dev": "ऽ",
         "role": "avagraha（省音符）",
-        "tip": "标记此处吞掉了词首短 a（如 saṅgo 'stu）"
+        "tip": "标记此处吞掉了词首短 a（如 saṅgo 'stu）",
+        "audio": "audio/letters/mark-avagraha.mp3"
       },
       {
         "iast": "virāma",
         "dev": "्",
         "role": "去元音符",
-        "tip": "杀掉辅音自带的 a，或标示词尾纯辅音"
+        "tip": "杀掉辅音自带的 a，或标示词尾纯辅音",
+        "audio": "audio/letters/mark-virama.mp3"
       },
       {
         "iast": "| / ||",
         "dev": "। / ॥",
         "role": "daṇḍa（竖线句读）",
-        "tip": "। 半偈停顿，॥ 全偈收束"
+        "tip": "। 半偈停顿，॥ 全偈收束",
+        "audio": "audio/letters/mark-danda.mp3"
       }
     ],
     "conjuncts": [
@@ -6945,37 +7331,43 @@
         "iast": "kṣ",
         "dev": "क्ष",
         "parts": "k + ṣ",
-        "tip": "如 kṣetra（原野）"
+        "tip": "如 kṣetra（原野）",
+        "audio": "audio/letters/l-kss.mp3"
       },
       {
         "iast": "jñ",
         "dev": "ज्ञ",
         "parts": "j + ñ",
-        "tip": "古读 jñ，今常读 gyã；如 jñāna"
+        "tip": "古读 jñ，今常读 gyã；如 jñāna",
+        "audio": "audio/letters/l-jny.mp3"
       },
       {
         "iast": "śr",
         "dev": "श्र",
         "parts": "ś + r",
-        "tip": "如 śrī（吉祥）"
+        "tip": "如 śrī（吉祥）",
+        "audio": "audio/letters/l-shr.mp3"
       },
       {
         "iast": "tr",
         "dev": "त्र",
         "parts": "t + r",
-        "tip": "如 putra / kṣetra"
+        "tip": "如 putra / kṣetra",
+        "audio": "audio/letters/l-tr.mp3"
       },
       {
         "iast": "pr",
         "dev": "प्र",
         "parts": "p + r",
-        "tip": "如 prajñā"
+        "tip": "如 prajñā",
+        "audio": "audio/letters/l-pr.mp3"
       },
       {
         "iast": "dr",
         "dev": "द्र",
         "parts": "d + r",
-        "tip": "如 droṇa"
+        "tip": "如 droṇa",
+        "audio": "audio/letters/l-dr.mp3"
       }
     ],
     "declensions": [
@@ -7207,6 +7599,260 @@
         "draft": "以果报为行事之因"
       }
     ]
+  },
+  "audio": {
+    "voice": "hi-IN-SwaraNeural",
+    "fallbackVoice": "macOS:Lekha",
+    "format": "mp3 24kHz mono 32kbps",
+    "counts": {
+      "verses": 29,
+      "words": 150,
+      "letters": 58,
+      "total": 237
+    },
+    "verses": {
+      "1.1": "audio/verses/gita-1-1.mp3",
+      "1.2": "audio/verses/gita-1-2.mp3",
+      "1.3": "audio/verses/gita-1-3.mp3",
+      "1.4": "audio/verses/gita-1-4.mp3",
+      "1.5": "audio/verses/gita-1-5.mp3",
+      "2.1": "audio/verses/gita-2-1.mp3",
+      "2.2": "audio/verses/gita-2-2.mp3",
+      "2.3": "audio/verses/gita-2-3.mp3",
+      "2.4": "audio/verses/gita-2-4.mp3",
+      "2.5": "audio/verses/gita-2-5.mp3",
+      "2.11": "audio/verses/gita-2-11.mp3",
+      "2.12": "audio/verses/gita-2-12.mp3",
+      "2.13": "audio/verses/gita-2-13.mp3",
+      "2.14": "audio/verses/gita-2-14.mp3",
+      "2.15": "audio/verses/gita-2-15.mp3",
+      "2.16": "audio/verses/gita-2-16.mp3",
+      "2.17": "audio/verses/gita-2-17.mp3",
+      "2.18": "audio/verses/gita-2-18.mp3",
+      "2.19": "audio/verses/gita-2-19.mp3",
+      "2.20": "audio/verses/gita-2-20.mp3",
+      "2.21": "audio/verses/gita-2-21.mp3",
+      "2.22": "audio/verses/gita-2-22.mp3",
+      "2.23": "audio/verses/gita-2-23.mp3",
+      "2.24": "audio/verses/gita-2-24.mp3",
+      "2.25": "audio/verses/gita-2-25.mp3",
+      "2.26": "audio/verses/gita-2-26.mp3",
+      "2.27": "audio/verses/gita-2-27.mp3",
+      "2.47": "audio/verses/gita-2-47.mp3",
+      "2.48": "audio/verses/gita-2-48.mp3"
+    },
+    "words": {
+      "dharma": "audio/words/w-dharma.mp3",
+      "kṣetra": "audio/words/w-kssetra.mp3",
+      "arjuna": "audio/words/w-arjuna.mp3",
+      "kṛṣṇa": "audio/words/w-kr_ssn_a.mp3",
+      "karma": "audio/words/w-karma.mp3",
+      "guru": "audio/words/w-guru.mp3",
+      "gaja": "audio/words/w-gaja.mp3",
+      "kāka": "audio/words/w-kaaka.mp3",
+      "nara": "audio/words/w-nara.mp3",
+      "jñāna": "audio/words/w-jnyaana.mp3",
+      "jala": "audio/words/w-jala.mp3",
+      "citta": "audio/words/w-citta.mp3",
+      "deva": "audio/words/w-deva.mp3",
+      "dāna": "audio/words/w-daana.mp3",
+      "tvam": "audio/words/w-tvam.mp3",
+      "phala": "audio/words/w-phala.mp3",
+      "putra": "audio/words/w-putra.mp3",
+      "bhakti": "audio/words/w-bhakti.mp3",
+      "yoga": "audio/words/w-yoga.mp3",
+      "loka": "audio/words/w-loka.mp3",
+      "śoka": "audio/words/w-shoka.mp3",
+      "devaḥ": "audio/words/w-devah_.mp3",
+      "devam": "audio/words/w-devam.mp3",
+      "kṣetre": "audio/words/w-kssetre.mp3",
+      "kṣ": "audio/words/w-kss.mp3",
+      "jñ": "audio/words/w-jny.mp3",
+      "śr": "audio/words/w-shr.mp3",
+      "arjunaḥ": "audio/words/w-arjunah_.mp3",
+      "kṛṣṇaḥ": "audio/words/w-kr_ssn_ah_.mp3",
+      "dharmam": "audio/words/w-dharmam.mp3",
+      "phalam": "audio/words/w-phalam.mp3",
+      "devena": "audio/words/w-devena.mp3",
+      "yogena": "audio/words/w-yogena.mp3",
+      "dharmeṇa": "audio/words/w-dharmen_a.mp3",
+      "devasya": "audio/words/w-devasya.mp3",
+      "dharmasya": "audio/words/w-dharmasya.mp3",
+      "arjunasya": "audio/words/w-arjunasya.mp3",
+      "deve": "audio/words/w-deve.mp3",
+      "dharmakṣetre": "audio/words/w-dharmakssetre.mp3",
+      "asti": "audio/words/w-asti.mp3",
+      "santi": "audio/words/w-santi.mp3",
+      "asmi": "audio/words/w-asmi.mp3",
+      "bhavati": "audio/words/w-bhavati.mp3",
+      "bhavanti": "audio/words/w-bhavanti.mp3",
+      "bhūḥ": "audio/words/w-bhuuh_.mp3",
+      "ca": "audio/words/w-ca.mp3",
+      "eva": "audio/words/w-eva.mp3",
+      "iti": "audio/words/w-iti.mp3",
+      "kurukṣetre": "audio/words/w-kurukssetre.mp3",
+      "samavetāḥ": "audio/words/w-samavetaah_.mp3",
+      "yuyutsavaḥ": "audio/words/w-yuyutsavah_.mp3",
+      "pāṇḍavāḥ": "audio/words/w-paan_d_avaah_.mp3",
+      "devī": "audio/words/w-devii.mp3",
+      "nadī": "audio/words/w-nadii.mp3",
+      "kathā": "audio/words/w-kathaa.mp3",
+      "agni": "audio/words/w-agni.mp3",
+      "vāyu": "audio/words/w-vaayu.mp3",
+      "madhu": "audio/words/w-madhu.mp3",
+      "jñānam": "audio/words/w-jnyaanam.mp3",
+      "kurukṣetra": "audio/words/w-kurukssetra.mp3",
+      "dharmakṣetra": "audio/words/w-dharmakssetra.mp3",
+      "karmaphala": "audio/words/w-karmaphala.mp3",
+      "jñānayoga": "audio/words/w-jnyaanayoga.mp3",
+      "bhaktiyoga": "audio/words/w-bhaktiyoga.mp3",
+      "māmakāḥ": "audio/words/w-maamakaah_.mp3",
+      "sañjaya": "audio/words/w-sanyjaya.mp3",
+      "kuru": "audio/words/w-kuru.mp3",
+      "pāṇḍavāś": "audio/words/w-paan_d_avaash.mp3",
+      "karmaṇi": "audio/words/w-karman_i.mp3",
+      "adhikāraḥ": "audio/words/w-adhikaarah_.mp3",
+      "te": "audio/words/w-te.mp3",
+      "phaleṣu": "audio/words/w-phalessu.mp3",
+      "mā": "audio/words/w-maa.mp3",
+      "kadācana": "audio/words/w-kadaacana.mp3",
+      "karmaphalahetuḥ": "audio/words/w-karmaphalahetuh_.mp3",
+      "saṅgaḥ": "audio/words/w-sanggah_.mp3",
+      "astu": "audio/words/w-astu.mp3",
+      "akarmaṇi": "audio/words/w-akarman_i.mp3",
+      "kṛpayā": "audio/words/w-kr_payaa.mp3",
+      "āviṣṭam": "audio/words/w-aavisst_am.mp3",
+      "dṛṣṭvā": "audio/words/w-dr_sst_vaa.mp3",
+      "viṣīdantam": "audio/words/w-vissiidantam.mp3",
+      "uvāca": "audio/words/w-uvaaca.mp3",
+      "madhusūdanaḥ": "audio/words/w-madhusuudanah_.mp3",
+      "kutaḥ": "audio/words/w-kutah_.mp3",
+      "kaśmalam": "audio/words/w-kashmalam.mp3",
+      "viṣame": "audio/words/w-vissame.mp3",
+      "klaibyam": "audio/words/w-klaibyam.mp3",
+      "tyaktvā": "audio/words/w-tyaktvaa.mp3",
+      "uttiṣṭha": "audio/words/w-uttisst_ha.mp3",
+      "bhīṣmam": "audio/words/w-bhiissmam.mp3",
+      "saṅkhye": "audio/words/w-sangkhye.mp3",
+      "pūjārhau": "audio/words/w-puujaarhau.mp3",
+      "gurūn": "audio/words/w-guruun.mp3",
+      "bhaikṣyam": "audio/words/w-bhaikssyam.mp3",
+      "bhogān": "audio/words/w-bhogaan.mp3",
+      "aśocyān": "audio/words/w-ashocyaan.mp3",
+      "paṇḍitāḥ": "audio/words/w-pan_d_itaah_.mp3",
+      "gatāsūn": "audio/words/w-gataasuun.mp3",
+      "janādhipāḥ": "audio/words/w-janaadhipaah_.mp3",
+      "bhaviṣyāmaḥ": "audio/words/w-bhavissyaamah_.mp3",
+      "āsam": "audio/words/w-aasam.mp3",
+      "dehinaḥ": "audio/words/w-dehinah_.mp3",
+      "dehāntaraprāptiḥ": "audio/words/w-dehaantarapraaptih_.mp3",
+      "dhīraḥ": "audio/words/w-dhiirah_.mp3",
+      "mātrāsparśāḥ": "audio/words/w-maatraasparshaah_.mp3",
+      "anityāḥ": "audio/words/w-anityaah_.mp3",
+      "titikṣasva": "audio/words/w-titikssasva.mp3",
+      "puruṣarṣabha": "audio/words/w-purussarssabha.mp3",
+      "samaduḥkhasukham": "audio/words/w-samaduh_khasukham.mp3",
+      "amṛtatvāya": "audio/words/w-amr_tatvaaya.mp3",
+      "asataḥ": "audio/words/w-asatah_.mp3",
+      "sataḥ": "audio/words/w-satah_.mp3",
+      "tattvadarśibhiḥ": "audio/words/w-tattvadarshibhih_.mp3",
+      "avināśi": "audio/words/w-avinaashi.mp3",
+      "tatam": "audio/words/w-tatam.mp3",
+      "kartum": "audio/words/w-kartum.mp3",
+      "antavantaḥ": "audio/words/w-antavantah_.mp3",
+      "śarīriṇaḥ": "audio/words/w-shariirin_ah_.mp3",
+      "yudhyasva": "audio/words/w-yudhyasva.mp3",
+      "hantāram": "audio/words/w-hantaaram.mp3",
+      "hanyate": "audio/words/w-hanyate.mp3",
+      "vijānītaḥ": "audio/words/w-vijaaniitah_.mp3",
+      "jāyate": "audio/words/w-jaayate.mp3",
+      "śāśvataḥ": "audio/words/w-shaashvatah_.mp3",
+      "purāṇaḥ": "audio/words/w-puraan_ah_.mp3",
+      "avyayam": "audio/words/w-avyayam.mp3",
+      "ghātayati": "audio/words/w-ghaatayati.mp3",
+      "vāsāṃsi": "audio/words/w-vaasaam_si.mp3",
+      "jīrṇāni": "audio/words/w-jiirn_aani.mp3",
+      "navāni": "audio/words/w-navaani.mp3",
+      "samatvam": "audio/words/w-samatvam.mp3",
+      "evādhikāraḥ": "audio/words/w-evaadhikaarah_.mp3",
+      "caiva": "audio/words/w-caiva.mp3",
+      "karoti": "audio/words/w-karoti.mp3",
+      "chindanti": "audio/words/w-chindanti.mp3",
+      "pāvakaḥ": "audio/words/w-paavakah_.mp3",
+      "mārutaḥ": "audio/words/w-maarutah_.mp3",
+      "acchedyaḥ": "audio/words/w-acchedyah_.mp3",
+      "sthāṇuḥ": "audio/words/w-sthaan_uh_.mp3",
+      "sanātanaḥ": "audio/words/w-sanaatanah_.mp3",
+      "jātasya": "audio/words/w-jaatasya.mp3",
+      "dhruvaḥ": "audio/words/w-dhruvah_.mp3",
+      "aparihārye": "audio/words/w-aparihaarye.mp3",
+      "yogasthaḥ": "audio/words/w-yogasthah_.mp3",
+      "karmāṇi": "audio/words/w-karmaan_i.mp3",
+      "dhanañjaya": "audio/words/w-dhananyjaya.mp3",
+      "siddhyasiddhyoḥ": "audio/words/w-siddhyasiddhyoh_.mp3",
+      "ucyate": "audio/words/w-ucyate.mp3",
+      "bhūtvā": "audio/words/w-bhuutvaa.mp3"
+    },
+    "letters": {
+      "a": "audio/letters/l-a.mp3",
+      "ā": "audio/letters/l-aa.mp3",
+      "i": "audio/letters/l-i.mp3",
+      "ī": "audio/letters/l-ii.mp3",
+      "u": "audio/letters/l-u.mp3",
+      "ū": "audio/letters/l-uu.mp3",
+      "ṛ": "audio/letters/l-r_.mp3",
+      "ṝ": "audio/letters/l-rr_.mp3",
+      "ḷ": "audio/letters/l-l_.mp3",
+      "e": "audio/letters/l-e.mp3",
+      "ai": "audio/letters/l-ai.mp3",
+      "o": "audio/letters/l-o.mp3",
+      "au": "audio/letters/l-au.mp3",
+      "ḹ": "audio/letters/l-ll_.mp3",
+      "k": "audio/letters/l-k.mp3",
+      "kh": "audio/letters/l-kh.mp3",
+      "g": "audio/letters/l-g.mp3",
+      "gh": "audio/letters/l-gh.mp3",
+      "ṅ": "audio/letters/l-ng.mp3",
+      "c": "audio/letters/l-c.mp3",
+      "ch": "audio/letters/l-ch.mp3",
+      "j": "audio/letters/l-j.mp3",
+      "jh": "audio/letters/l-jh.mp3",
+      "ñ": "audio/letters/l-ny.mp3",
+      "ṭ": "audio/letters/l-t_.mp3",
+      "ṭh": "audio/letters/l-t_h.mp3",
+      "ḍ": "audio/letters/l-d_.mp3",
+      "ḍh": "audio/letters/l-d_h.mp3",
+      "ṇ": "audio/letters/l-n_.mp3",
+      "t": "audio/letters/l-t.mp3",
+      "th": "audio/letters/l-th.mp3",
+      "d": "audio/letters/l-d.mp3",
+      "dh": "audio/letters/l-dh.mp3",
+      "n": "audio/letters/l-n.mp3",
+      "p": "audio/letters/l-p.mp3",
+      "ph": "audio/letters/l-ph.mp3",
+      "b": "audio/letters/l-b.mp3",
+      "bh": "audio/letters/l-bh.mp3",
+      "m": "audio/letters/l-m.mp3",
+      "y": "audio/letters/l-y.mp3",
+      "r": "audio/letters/l-r.mp3",
+      "l": "audio/letters/l-l.mp3",
+      "v": "audio/letters/l-v.mp3",
+      "ś": "audio/letters/l-sh.mp3",
+      "ṣ": "audio/letters/l-ss.mp3",
+      "s": "audio/letters/l-s.mp3",
+      "h": "audio/letters/l-h.mp3",
+      "ṃ": "audio/letters/mark-m.mp3",
+      "ḥ": "audio/letters/mark-h.mp3",
+      "'": "audio/letters/mark-avagraha.mp3",
+      "virāma": "audio/letters/mark-virama.mp3",
+      "| / ||": "audio/letters/mark-danda.mp3",
+      "kṣ": "audio/letters/l-kss.mp3",
+      "jñ": "audio/letters/l-jny.mp3",
+      "śr": "audio/letters/l-shr.mp3",
+      "tr": "audio/letters/l-tr.mp3",
+      "pr": "audio/letters/l-pr.mp3",
+      "dr": "audio/letters/l-dr.mp3"
+    }
   }
 };
 });

@@ -142,8 +142,288 @@
   var audioCtx = null;
   var drawerTab = 'alphabet';
   var verseQuery = '';
-  var speechNotice = '';
+  var audioStatusMsg = '';
+  var audioStatusKind = '';
+  var playToken = 0;
+  var pendingSpeechTimer = null;
+  var cachedVoices = [];
   var revealedWords = {};
+
+  function rateLabel(r) {
+    return Number(r).toFixed(2).replace(/\.00$/, '.0').replace(/\.70$/, '.7') + 'x';
+  }
+
+  function speedButtonsHtml() {
+    var rate = state.prefs.speechRate;
+    return '<div class="speed-group" aria-label="语速">' +
+      [0.7, 0.85, 1.0].map(function (r) {
+        return '<button type="button" class="speed-btn' + (rate === r ? ' on' : '') + '" data-rate="' + r + '">' + rateLabel(r) + '</button>';
+      }).join('') +
+      '</div>';
+  }
+
+  function setAudioStatus(msg, kind) {
+    audioStatusMsg = msg || '';
+    audioStatusKind = kind || '';
+    var els = document.querySelectorAll('.audio-status');
+    els.forEach(function (el) {
+      el.textContent = audioStatusMsg || '内置人声 MP3 优先，播放失败时自动切换系统语音兜底。';
+      el.className = 'audio-status' + (audioStatusKind ? ' ' + audioStatusKind : '');
+    });
+  }
+
+  function audioStatusHtml() {
+    return '<p class="audio-status' + (audioStatusKind ? ' ' + audioStatusKind : '') + '" id="audioStatus">' +
+      esc(audioStatusMsg || '内置人声 MP3 优先，播放失败时自动切换系统语音兜底。') +
+      '</p>';
+  }
+
+  function audioPlayerEl() {
+    return $('audioPlayer');
+  }
+
+  function refreshVoices() {
+    try {
+      if ('speechSynthesis' in window && window.speechSynthesis.getVoices) {
+        cachedVoices = window.speechSynthesis.getVoices() || [];
+      }
+    } catch (err) {
+      cachedVoices = [];
+    }
+    return cachedVoices;
+  }
+
+  function iastToReadableLatin(text) {
+    return String(text || '')
+      .toLowerCase()
+      .replace(/ā/g, 'aa')
+      .replace(/ī/g, 'ee')
+      .replace(/ū/g, 'oo')
+      .replace(/[ṛṝ]/g, 'ri')
+      .replace(/[ḷḹ]/g, 'li')
+      .replace(/[śṣ]/g, 'sh')
+      .replace(/\bc/g, 'ch')
+      .replace(/chh/g, 'ch')
+      .replace(/c/g, 'ch')
+      .replace(/ṅ/g, 'ng')
+      .replace(/ñ/g, 'ny')
+      .replace(/[ṭ]/g, 't')
+      .replace(/[ḍ]/g, 'd')
+      .replace(/[ṇ]/g, 'n')
+      .replace(/[ṃṁ]/g, 'm')
+      .replace(/ḥ/g, 'h')
+      .replace(/[|।॥]/g, ', ')
+      .replace(/['’]/g, '')
+      .replace(/\s+/g, ' ')
+      .trim();
+  }
+
+  // Safe Web Speech API helper (fallback layer)
+  function pickFallbackVoice() {
+    var voices = cachedVoices.length ? cachedVoices : refreshVoices();
+    var sa = voices.find(function (v) { return /^sa(\b|[-_])/i.test(v.lang); });
+    if (sa) return { voice: sa, indic: true };
+    var hi = voices.find(function (v) { return /^hi(\b|[-_])/i.test(v.lang); });
+    if (hi) return { voice: hi, indic: true };
+    var enIn = voices.find(function (v) { return /^en[-_]IN/i.test(v.lang); });
+    if (enIn) return { voice: enIn, indic: false };
+    var en = voices.find(function (v) { return /^en(\b|[-_])/i.test(v.lang); });
+    if (en) return { voice: en, indic: false };
+    if (voices.length) return { voice: voices[0], indic: false };
+    return null;
+  }
+
+  function clearPendingSpeech() {
+    if (pendingSpeechTimer) {
+      clearTimeout(pendingSpeechTimer);
+      pendingSpeechTimer = null;
+    }
+  }
+
+  function stopAudio(keepStatus) {
+    playToken += 1;
+    clearPendingSpeech();
+    var ap = audioPlayerEl();
+    if (ap) {
+      ap.onloadedmetadata = null;
+      ap.onplaying = null;
+      ap.onended = null;
+      ap.onerror = null;
+      try {
+        ap.pause();
+        ap.currentTime = 0;
+      } catch (err) {}
+    }
+    try {
+      if ('speechSynthesis' in window && window.speechSynthesis.cancel) {
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+        }
+      }
+    } catch (err) {}
+    if (!keepStatus) {
+      setAudioStatus('已停止播放。', '');
+    }
+  }
+
+  function speakFallback(devText, iastText, label, token, reasonPrefix) {
+    if (token !== playToken) return;
+    try {
+      if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
+        setAudioStatus((reasonPrefix ? reasonPrefix + '；' : '') + '当前浏览器不支持系统语音兜底。', 'warn');
+        toast('音频加载失败且浏览器不支持语音兜底');
+        return;
+      }
+      var picked = pickFallbackVoice();
+      if (!picked) {
+        setAudioStatus((reasonPrefix ? reasonPrefix + '；' : '') + '未检测到可用系统语音包，请检查网络或刷新重试。', 'warn');
+        toast('暂无可用语音，请稍后重试');
+        return;
+      }
+      var rate = state.prefs.speechRate || 0.85;
+      var textToSpeak = picked.indic
+        ? String(devText || '').replace(/[।॥]/g, '। ')
+        : iastToReadableLatin(iastText || '');
+      if (!textToSpeak) {
+        setAudioStatus('缺少可读文本，已跳过朗读。', 'warn');
+        return;
+      }
+
+      var fire = function () {
+        if (token !== playToken) return;
+        try {
+          var u = new SpeechSynthesisUtterance(textToSpeak);
+          u.voice = picked.voice;
+          u.lang = picked.voice.lang || (picked.indic ? 'hi-IN' : 'en-US');
+          u.rate = rate;
+          u.onstart = function () {
+            if (token !== playToken) return;
+            var tag = picked.indic
+              ? '系统语音兜底 · ' + picked.voice.name + ' · ' + rateLabel(rate)
+              : '系统语音兜底（近似读音）· ' + picked.voice.name + ' · ' + rateLabel(rate);
+            setAudioStatus(tag + (label ? ' · ' + label : ''), 'fallback');
+          };
+          u.onend = function () {
+            if (token !== playToken) return;
+            setAudioStatus('朗读完毕（系统语音兜底 · ' + rateLabel(rate) + '）。', 'fallback');
+          };
+          u.onerror = function () {
+            if (token !== playToken) return;
+            setAudioStatus('系统语音兜底也未能启动，请检查设备音量与网络。', 'warn');
+          };
+          window.speechSynthesis.speak(u);
+          if (label) toast('兜底朗读：' + label);
+        } catch (err) {
+          setAudioStatus('系统语音启动失败，请重试。', 'warn');
+        }
+      };
+
+      // Avoid Chromium same-tick cancel() -> speak() swallow bug.
+      var needDelay = false;
+      try {
+        if (window.speechSynthesis.speaking || window.speechSynthesis.pending) {
+          window.speechSynthesis.cancel();
+          needDelay = true;
+        }
+      } catch (err) {}
+      if (needDelay) {
+        pendingSpeechTimer = setTimeout(fire, 60);
+      } else {
+        fire();
+      }
+    } catch (err) {
+      setAudioStatus('朗读兜底暂不可用，不影响跟练。', 'warn');
+    }
+  }
+
+  function playAudio(opts) {
+    opts = opts || {};
+    var src = opts.src || '';
+    var devText = opts.devText || '';
+    var iastText = opts.iastText || '';
+    var label = opts.label || '';
+    var rate = state.prefs.speechRate || 0.85;
+
+    stopAudio(true);
+    var token = playToken;
+    var ap = audioPlayerEl();
+
+    if (src && ap) {
+      setAudioStatus('正在加载人声 MP3 · ' + rateLabel(rate) + (label ? ' · ' + label : '') + '…', '');
+      var switched = false;
+      var fallbackOnce = function (reason) {
+        if (switched || token !== playToken) return;
+        switched = true;
+        speakFallback(devText, iastText, label, token, reason);
+      };
+
+      ap.onplaying = function () {
+        if (token !== playToken) return;
+        setAudioStatus('人声 MP3 · ' + rateLabel(ap.playbackRate || rate) + (label ? ' · 正在朗读 ' + label : ''), 'playing');
+      };
+      ap.onended = function () {
+        if (token !== playToken) return;
+        setAudioStatus('人声 MP3 · ' + rateLabel(ap.playbackRate || rate) + ' · 朗读完毕', '');
+      };
+      ap.onerror = function () {
+        fallbackOnce('人声 MP3 加载失败');
+      };
+
+      try {
+        ap.pause();
+        ap.src = src;
+        if ('preservesPitch' in ap) ap.preservesPitch = true;
+        ap.defaultPlaybackRate = rate;
+        ap.playbackRate = rate;
+        ap.onloadedmetadata = function () {
+          if (token !== playToken) return;
+          ap.playbackRate = state.prefs.speechRate || rate;
+        };
+        ap.load();
+        ap.playbackRate = rate;
+        var playPromise = ap.play();
+        if (playPromise && typeof playPromise.catch === 'function') {
+          playPromise.catch(function (err) {
+            if (token !== playToken) return;
+            if (err && err.name === 'NotAllowedError') {
+              setAudioStatus('浏览器拦截了自动播放，请再次点击朗读按钮。', 'warn');
+              toast('请点击按钮以允许播放声音');
+              return;
+            }
+            if (err && err.name === 'AbortError') return;
+            fallbackOnce('MP3 播放受阻');
+          });
+        }
+        return;
+      } catch (err) {
+        fallbackOnce('MP3 播放异常');
+        return;
+      }
+    }
+
+    speakFallback(devText, iastText, label, token, '');
+  }
+
+  function bindSpeedButtons(container) {
+    if (!container) return;
+    container.querySelectorAll('[data-rate]').forEach(function (btn) {
+      btn.onclick = function () {
+        var nextRate = Number(btn.dataset.rate);
+        state.prefs.speechRate = nextRate;
+        saveState();
+        container.querySelectorAll('[data-rate]').forEach(function (b) {
+          b.classList.toggle('on', Number(b.dataset.rate) === nextRate);
+        });
+        var ap = audioPlayerEl();
+        if (ap && !ap.paused && ap.currentSrc) {
+          ap.playbackRate = nextRate;
+          setAudioStatus('人声 MP3 · ' + rateLabel(nextRate) + ' · 播放中', 'playing');
+        } else {
+          setAudioStatus('已切换倍速：' + rateLabel(nextRate) + '（内置人声 MP3 优先）。', '');
+        }
+      };
+    });
+  }
 
   function pickFirstUndoneStep(dayNum) {
     var idx = getEntry(dayNum).steps.findIndex(function (v) { return !v; });
@@ -248,71 +528,6 @@
     $('btnTimer').textContent = isRunning ? '暂停' : (timeLeft === 0 ? '重来' : '开始');
   }
 
-  // Safe Web Speech API helper
-  function findSanskritVoice() {
-    try {
-      if (!('speechSynthesis' in window) || !window.speechSynthesis.getVoices) return null;
-      var voices = window.speechSynthesis.getVoices() || [];
-      var sa = voices.find(function (v) { return /^sa(\b|[-_])/i.test(v.lang); });
-      if (sa) return sa;
-      var hi = voices.find(function (v) { return /^hi(\b|[-_])/i.test(v.lang); });
-      if (hi) return hi;
-      return null;
-    } catch (err) {
-      return null;
-    }
-  }
-
-  function stopSpeech() {
-    try {
-      if ('speechSynthesis' in window && window.speechSynthesis.cancel) {
-        window.speechSynthesis.cancel();
-      }
-    } catch (err) {}
-  }
-
-  function speakText(devText, label) {
-    try {
-      if (!('speechSynthesis' in window) || typeof window.SpeechSynthesisUtterance !== 'function') {
-        speechNotice = '当前浏览器不支持 Web Speech 朗读，请直接跟着 IAST 慢念。';
-        renderSpeechHint();
-        toast('浏览器不支持语音朗读');
-        return;
-      }
-      var voice = findSanskritVoice();
-      if (!voice) {
-        speechNotice = '当前设备未检测到梵语/印地语（sa/hi）语音包，已自动跳过朗读，建议慢读天城体。';
-        renderSpeechHint();
-        toast('缺少 sa/hi 语音包，可先自行跟读');
-        return;
-      }
-      stopSpeech();
-      var clean = String(devText || '').replace(/[।॥]/g, '। ');
-      var u = new SpeechSynthesisUtterance(clean);
-      u.voice = voice;
-      u.lang = voice.lang || 'hi-IN';
-      u.rate = state.prefs.speechRate || 0.85;
-      u.onerror = function () {
-        speechNotice = '朗读未能启动（系统语音服务暂不可用），请直接跟读文本。';
-        renderSpeechHint();
-      };
-      speechNotice = '使用语音：' + voice.name + '（' + voice.lang + '） · ' + u.rate.toFixed(2).replace(/\.00$/, '.0') + 'x';
-      renderSpeechHint();
-      window.speechSynthesis.speak(u);
-      if (label) toast('朗读：' + label);
-    } catch (err) {
-      speechNotice = '朗读功能暂不可用，不影响跟练。';
-      renderSpeechHint();
-    }
-  }
-
-  function renderSpeechHint() {
-    var el = $('speechHint');
-    if (el) {
-      el.textContent = speechNotice || '优先调用浏览器 sa/hi 语音包；若设备无语音包会温和提示。';
-    }
-  }
-
   function buildDaySelect() {
     var sel = $('daySelect');
     if (!sel) return;
@@ -363,6 +578,7 @@
     }).join('');
     $('stepNav').querySelectorAll('.step-row').forEach(function (btn) {
       btn.onclick = function () {
+        stopAudio(true);
         curStep = Number(btn.dataset.step);
         resetTimer();
         renderRail();
@@ -386,7 +602,6 @@
         }).join('') + '</div>'
       : '';
 
-    var rate = state.prefs.speechRate;
     var hideIast = state.prefs.hideIast;
     var speakerHtml = v.speaker
       ? '<div class="verse-speaker"><span class="dev">' + esc(v.speakerDevanagari) + '</span><span class="iast">' + esc(v.speaker) + '</span>' + (v.speakerZh ? ' · ' + esc(v.speakerZh) : '') + '</div>'
@@ -409,14 +624,10 @@
       '<div class="toolbar">' +
       '<button type="button" class="btn primary sm" id="btnSpeakVerse">朗读本偈</button>' +
       '<button type="button" class="btn sm" id="btnStopSpeech">停止</button>' +
-      '<div class="speed-group" aria-label="语速">' +
-      [0.7, 0.85, 1.0].map(function (r) {
-        return '<button type="button" class="speed-btn' + (rate === r ? ' on' : '') + '" data-rate="' + r + '">' + r.toFixed(2).replace(/\.00$/, '.0').replace(/\.70$/, '.7') + 'x</button>';
-      }).join('') +
-      '</div>' +
+      speedButtonsHtml() +
       '<button type="button" class="btn sm' + (hideIast ? ' active' : '') + '" id="btnToggleIast">' + (hideIast ? '显示 IAST' : '隐藏 IAST（盲读）') + '</button>' +
       '</div>' +
-      '<p class="speech-hint" id="speechHint">' + esc(speechNotice || '优先调用浏览器 sa/hi 语音包；若设备无语音包会温和提示。') + '</p>' +
+      audioStatusHtml() +
       '<details class="fold"><summary>展开逐词切分（padaccheda）与节奏提示</summary><div class="fold-body">' +
       '<p class="muted" style="font-size:12px;margin:10px 0 6px;"><strong>节奏：</strong>' + esc(v.rhythm) + '</p>' +
       '<p class="muted" style="font-size:12px;margin:0 0 10px;"><strong>大意：</strong>' + esc(v.summaryZh) + '</p>' +
@@ -449,24 +660,33 @@
     return (
       '<div class="toolbar" style="margin-top:0;justify-content:space-between">' +
       '<span class="muted" style="font-size:12px">' + esc(labelNote) + '</span>' +
+      '<div style="display:flex;gap:8px;align-items:center;flex-wrap:wrap">' +
+      speedButtonsHtml() +
+      '<button type="button" class="btn sm" id="btnStopSpeech">停止</button>' +
       '<button type="button" class="btn sm' + (mask ? ' active' : '') + '" id="btnToggleMask">' + (mask ? '取消遮罩默写' : '遮罩默写') + '</button>' +
       '</div>' +
-      '<div class="words-grid">' + cards + '</div>'
+      '</div>' +
+      '<div class="words-grid">' + cards + '</div>' +
+      audioStatusHtml()
     );
   }
 
   function alphabetItemsForDay(dayNum) {
     var ref = DATA.reference;
-    if (dayNum === 1) return { title: '短/长元音 a–ū（点击听读与看附标）', items: ref.vowels.slice(0, 6).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.kind + ' · 附标：' + x.matra + ' · ' + x.tip }; }) };
-    if (dayNum === 2) return { title: '卷舌元音与复合元音 ṛ–au', items: ref.vowels.slice(6, 13).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.kind + ' · 附标：' + x.matra + ' · ' + x.tip }; }) };
-    if (dayNum === 3) return { title: '喉音五字母（软腭）', items: ref.stopGroups[0].items.map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 4) return { title: '腭音五字母与 jñ', items: ref.stopGroups[1].items.concat([{ dev: 'ज्ञ', iast: 'jñ', role: '连写', tip: 'j + ñ，古读 jñ，今常读 gyã' }]).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 5) return { title: '卷舌音 vs 齿音对比', items: ref.stopGroups[2].items.concat(ref.stopGroups[3].items).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 6) return { title: '唇音五字母（ph 绝非 f）', items: ref.stopGroups[4].items.map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 7) return { title: '半元音 y r l v 与咝音 ś ṣ s h', items: ref.semivowels.concat(ref.sibilants).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 8) return { title: '辅助符号 ṃ · ḥ · avagraha · daṇḍa', items: ref.marks.map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.role + ' · ' + x.tip }; }) };
-    if (dayNum === 9) return { title: '高频连写字拆解', items: ref.conjuncts.map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.parts + ' · ' + x.tip }; }) };
-    return { title: '全表高频元音与连写速览', items: ref.vowels.slice(0, 6).concat(ref.conjuncts.slice(0, 4).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.parts + ' · ' + x.tip }; })).map(function (x) { return { dev: x.dev, iast: x.iast, tip: x.tip || (x.kind + ' · 附标：' + x.matra) }; }) };
+    var letterAudioMap = (DATA.audio && DATA.audio.letters) || {};
+    var pack = function (x, tipText) {
+      return { dev: x.dev, iast: x.iast, tip: tipText, audio: x.audio || letterAudioMap[x.iast] || '' };
+    };
+    if (dayNum === 1) return { title: '短/长元音 a–ū（点击听读与看附标）', items: ref.vowels.slice(0, 6).map(function (x) { return pack(x, x.kind + ' · 附标：' + x.matra + ' · ' + x.tip); }) };
+    if (dayNum === 2) return { title: '卷舌元音与复合元音 ṛ–au', items: ref.vowels.slice(6, 13).map(function (x) { return pack(x, x.kind + ' · 附标：' + x.matra + ' · ' + x.tip); }) };
+    if (dayNum === 3) return { title: '喉音五字母（软腭）', items: ref.stopGroups[0].items.map(function (x) { return pack(x, x.role + ' · ' + x.tip); }) };
+    if (dayNum === 4) return { title: '腭音五字母与 jñ', items: ref.stopGroups[1].items.concat([ref.conjuncts.find(function (c) { return c.iast === 'jñ'; }) || { dev: 'ज्ञ', iast: 'jñ', parts: 'j + ñ', tip: '古读 jñ，今常读 gyã' }]).map(function (x) { return pack(x, (x.role || '连写') + ' · ' + x.tip); }) };
+    if (dayNum === 5) return { title: '卷舌音 vs 齿音对比', items: ref.stopGroups[2].items.concat(ref.stopGroups[3].items).map(function (x) { return pack(x, x.role + ' · ' + x.tip); }) };
+    if (dayNum === 6) return { title: '唇音五字母（ph 绝非 f）', items: ref.stopGroups[4].items.map(function (x) { return pack(x, x.role + ' · ' + x.tip); }) };
+    if (dayNum === 7) return { title: '半元音 y r l v 与咝音 ś ṣ s h', items: ref.semivowels.concat(ref.sibilants).map(function (x) { return pack(x, x.role + ' · ' + x.tip); }) };
+    if (dayNum === 8) return { title: '辅助符号 ṃ · ḥ · avagraha · daṇḍa', items: ref.marks.map(function (x) { return pack(x, x.role + ' · ' + x.tip); }) };
+    if (dayNum === 9) return { title: '高频连写字拆解', items: ref.conjuncts.map(function (x) { return pack(x, x.parts + ' · ' + x.tip); }) };
+    return { title: '全表高频元音与连写速览', items: ref.vowels.slice(0, 6).concat(ref.conjuncts.slice(0, 4)).map(function (x) { return pack(x, x.parts ? (x.parts + ' · ' + x.tip) : (x.kind + ' · 附标：' + x.matra)); }) };
   }
 
   function renderDeclensionTable(hlCol) {
@@ -509,10 +729,11 @@
         '<div class="ref-card"><h3><span>' + esc(group.title) + '</span></h3>' +
         '<div class="glyph-grid">' +
         group.items.map(function (it, i) {
-          return '<button type="button" class="glyph-btn" data-gidx="' + i + '" data-gdev="' + esc(it.dev) + '" data-gtip="' + esc(it.iast + ' — ' + it.tip) + '"><span class="dev">' + esc(it.dev) + '</span><small>' + esc(it.iast) + '</small></button>';
+          return '<button type="button" class="glyph-btn" data-gidx="' + i + '" data-gdev="' + esc(it.dev) + '" data-giast="' + esc(it.iast) + '" data-gaudio="' + esc(it.audio || '') + '" data-gtip="' + esc(it.iast + ' — ' + it.tip) + '"><span class="dev">' + esc(it.dev) + '</span><small>' + esc(it.iast) + '</small></button>';
         }).join('') +
         '</div>' +
-        '<div class="glyph-detail" id="glyphDetail">点按任意字母查看发音部位与中文直观提示。</div>' +
+        '<div class="glyph-detail" id="glyphDetail">点按任意字母听读音，并查看发音部位与中文直观提示。</div>' +
+        audioStatusHtml() +
         '</div>'
       );
     }
@@ -726,18 +947,19 @@
       if (speakBtn) {
         speakBtn.onclick = function () {
           var v = VERSE_MAP[activeVerseId];
-          if (v) speakText(v.devanagariLines.join(' '), 'Gītā ' + v.id);
+          if (v) {
+            playAudio({
+              src: v.audio,
+              devText: v.devanagariLines.join(' '),
+              iastText: v.lines.join(' '),
+              label: 'Gītā ' + v.id
+            });
+          }
         };
       }
       var stopBtn = $('btnStopSpeech');
-      if (stopBtn) stopBtn.onclick = stopSpeech;
-      $('stepContent').querySelectorAll('[data-rate]').forEach(function (btn) {
-        btn.onclick = function () {
-          state.prefs.speechRate = Number(btn.dataset.rate);
-          saveState();
-          renderStage();
-        };
-      });
+      if (stopBtn) stopBtn.onclick = function () { stopAudio(false); };
+      bindSpeedButtons($('stepContent'));
       var iastBtn = $('btnToggleIast');
       if (iastBtn) {
         iastBtn.onclick = function () {
@@ -762,11 +984,21 @@
           renderStage();
         };
       }
+      var stopWordBtn = $('btnStopSpeech');
+      if (stopWordBtn) stopWordBtn.onclick = function () { stopAudio(false); };
+      bindSpeedButtons($('stepContent'));
       $('stepContent').querySelectorAll('[data-speak-word]').forEach(function (btn) {
         btn.onclick = function (ev) {
           ev.stopPropagation();
           var w = d.words[Number(btn.dataset.speakWord)];
-          if (w) speakText(w.devanagari, w.iast);
+          if (w) {
+            playAudio({
+              src: w.audio,
+              devText: w.devanagari,
+              iastText: w.iast,
+              label: w.iast
+            });
+          }
         };
       });
       $('stepContent').querySelectorAll('.word-card').forEach(function (card) {
@@ -784,7 +1016,12 @@
           btn.classList.add('on');
           var detail = $('glyphDetail');
           if (detail) detail.textContent = btn.dataset.gtip;
-          speakText(btn.dataset.gdev, btn.dataset.gdev);
+          playAudio({
+            src: btn.dataset.gaudio,
+            devText: btn.dataset.gdev,
+            iastText: btn.dataset.giast,
+            label: btn.dataset.giast
+          });
         };
       });
     } else if (curStep === 3) {
@@ -858,7 +1095,7 @@
   }
 
   function goDay(d) {
-    stopSpeech();
+    stopAudio(true);
     curDay = Math.max(1, Math.min(100, d));
     activeVerseId = getDayData(curDay).recite.verseId;
     curStep = pickFirstUndoneStep(curDay);
@@ -943,11 +1180,24 @@
       body.innerHTML =
         '<input type="search" id="verseSearch" placeholder="按偈号、IAST 词形或中文大意筛选…" value="' + esc(verseQuery) + '">' +
         list.map(function (v) {
-          return '<div class="ref-card"><h3><span>Gītā ' + esc(v.id) + '</span><span class="muted" style="font-size:11px">' + esc(v.meter) + '</span></h3>' +
+          return '<div class="ref-card"><h3><span>Gītā ' + esc(v.id) + '</span><span style="display:flex;gap:8px;align-items:center"><span class="muted" style="font-size:11px">' + esc(v.meter) + '</span><button type="button" class="btn sm ghost" data-drawer-verse="' + esc(v.id) + '" title="朗读此偈">读</button></span></h3>' +
             '<div class="dev-sm" style="margin-bottom:6px">' + v.devanagariLines.map(esc).join('<br>') + '</div>' +
             '<div class="iast" style="font-size:12px;color:#433930;margin-bottom:6px">' + v.lines.map(esc).join('<br>') + '</div>' +
             '<div class="muted" style="font-size:12px">' + esc(v.summaryZh) + '</div></div>';
         }).join('');
+      body.querySelectorAll('[data-drawer-verse]').forEach(function (btn) {
+        btn.onclick = function () {
+          var v = VERSE_MAP[btn.dataset.drawerVerse];
+          if (v) {
+            playAudio({
+              src: v.audio,
+              devText: v.devanagariLines.join(' '),
+              iastText: v.lines.join(' '),
+              label: 'Gītā ' + v.id
+            });
+          }
+        };
+      });
       var inp = $('verseSearch');
       if (inp) {
         inp.oninput = function () {
@@ -1017,6 +1267,7 @@
     } else if (ev.key === 'ArrowRight') {
       ev.preventDefault();
       if (curStep < 3) {
+        stopAudio(true);
         curStep += 1;
         resetTimer();
         renderRail();
@@ -1025,6 +1276,7 @@
     } else if (ev.key === 'ArrowLeft') {
       ev.preventDefault();
       if (curStep > 0) {
+        stopAudio(true);
         curStep -= 1;
         resetTimer();
         renderRail();
@@ -1035,8 +1287,13 @@
 
   // Warm up voices list on browsers that populate asynchronously.
   try {
-    if ('speechSynthesis' in window && window.speechSynthesis.addEventListener) {
-      window.speechSynthesis.addEventListener('voiceschanged', function () {});
+    if ('speechSynthesis' in window) {
+      refreshVoices();
+      if (window.speechSynthesis.addEventListener) {
+        window.speechSynthesis.addEventListener('voiceschanged', refreshVoices);
+      } else {
+        window.speechSynthesis.onvoiceschanged = refreshVoices;
+      }
     }
   } catch (err) {}
 
