@@ -14,7 +14,7 @@ usage() {
   ./check.sh 7                勾选指定天（Day 007）
   ./check.sh 3 4 5            一次补勾多天
   ./check.sh -u 3             撤销 Day 003 的勾选
-  ./check.sh --refresh        只重算状态计数与进度条，不改勾选（网页勾选后用它同步）
+  ./check.sh --refresh        重算状态计数与进度条、同步已勾行日期，不改勾选（网页勾选后用它同步）
   ./check.sh -m "拆字与词尾"   自定义 commit 说明
   ./check.sh --no-push         只 commit，不 push
   ./check.sh --status          仅查看进度，不做任何改动
@@ -43,6 +43,7 @@ p = pathlib.Path("打卡表.md")
 s = p.read_text(encoding="utf-8")
 notes = []
 changed = False
+flipped = []  # 这次翻动了勾选框的天，按处理顺序
 
 # 默认目标：编号最大的「已写日课且未勾选」的那天
 if mode == "check" and not args:
@@ -56,8 +57,8 @@ if mode == "check" and not args:
     else:
         mode = "status"
 
-def practice_date(day):
-    """实际打卡日期：先取 day-NNN.md 表头（Day NNN｜YYYY-MM-DD），取不到再用当天。"""
+def header_date(day):
+    """day-NNN.md 的表头日期（Day NNN｜YYYY-MM-DD）；文件不存在或表头不规范时返回 None。"""
     f = pathlib.Path(f"day-{day}.md")
     if f.exists():
         head = f.read_text(encoding="utf-8").split("\n", 1)[0].strip()
@@ -69,7 +70,20 @@ def practice_date(day):
                 pass
             else:
                 return m.group(1)
-    return datetime.date.today().isoformat()
+    return None
+
+def sync_row_date(s, day, fresh):
+    """把一条已勾行的日期写成实际打卡日期，返回 (改后的全文, 写入的日期)。
+    表头有规范日期就用表头；取不到时，刚勾上的行和还是占位符的行用当天，
+    已有日期的行保持不动，免得每换一天重跑都被改成新的当天。日期位格式不对就不动。"""
+    date = header_date(day)
+    if date is None:
+        cur = re.search(rf"^- \[x\] \*\*Day {day}\*\* · (\S*)", s, re.M)
+        if not fresh and (cur is None or cur.group(1) != "____-__-__"):
+            return s, None
+        date = datetime.date.today().isoformat()
+    pat = re.compile(rf"^(- \[x\] \*\*Day {day}\*\* · )(?:____-__-__|\d{{4}}-\d{{2}}-\d{{2}})(?= · |$)", re.M)
+    return pat.sub(lambda mm: mm.group(1) + date, s, count=1), date
 
 for n in args:
     if not 1 <= n <= 100:
@@ -85,17 +99,33 @@ for n in args:
             notes.append(f"跳过 Day {day}：打卡表找不到该行"); continue
         target = "x" if mode == "check" else " "
         if m.group(2) == target:
-            notes.append(f"Day {day} 已是目标状态，未改动"); continue
+            notes.append(f"Day {day} 已是目标状态，勾选框未改动"); continue
         s = pat.sub(lambda mm: mm.group(1) + target + mm.group(3), s, count=1)
-        if mode == "check":
-            # 行日期写成实际打卡日期，不再沿用 new-day.sh 的登记日期；日期位格式不对就不动
-            s = re.sub(rf"^(- \[x\] \*\*Day {day}\*\* · )(?:____-__-__|\d{{4}}-\d{{2}}-\d{{2}})(?= · |$)",
-                       lambda mm: mm.group(1) + practice_date(day), s, count=1, flags=re.M)
         changed = True
+        flipped.append(n)
         notes.append(f"{'已勾' if mode == 'check' else '已撤销'} Day {day}")
 
+# 同步已勾行日期：各模式改完勾选框后统一跑一遍，让已勾的行日期都等于 day-NNN.md 表头日期
+synced = []
+if mode != "status":
+    for m in re.finditer(r"^- \[x\] \*\*Day (\d{3})\*\*", s, re.M):
+        n = int(m.group(1))
+        s2, date = sync_row_date(s, f"{n:03d}", n in flipped)
+        if s2 != s:
+            s = s2
+            changed = True
+            if n not in flipped:
+                synced.append(n)
+                notes.append(f"Day {n:03d} 行日期同步为 {date}")
+
 count = len(re.findall(r"^- \[x\] \*\*Day \d{3}\*\*", s, re.M))
-latest = args[-1] if args else count
+# 提交信息用实际改动的天：先取翻动勾选框的最后一天，其次取只同步了日期的最后一天
+if flipped:
+    latest = flipped[-1]
+elif synced:
+    latest = synced[-1]
+else:
+    latest = args[-1] if args else count
 filled = round(count / 100 * 20)
 bar = "█" * filled + "░" * (20 - filled)
 
